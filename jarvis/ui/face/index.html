@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Jarvis</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; img-src data:">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="booting">
+<canvas id="core" aria-hidden="true"></canvas>
+
+<header id="brand" class="drag">
+  <h1 aria-label="Jarvis">J<i>·</i>A<i>·</i>R<i>·</i>V<i>·</i>I<i>·</i>S</h1>
+  <p id="link" role="status"><span>NEURAL INTERFACE</span><b></b><span id="online">CONNECTING</span></p>
+</header>
+
+<div id="clock" class="drag"><time id="time"></time><time id="date"></time></div>
+<nav id="window" aria-label="Window">
+  <button id="w-personal" aria-pressed="false" aria-controls="private-view"><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="8.6"/><circle cx="10" cy="7.4" r="3"/><path d="M4 16q6-8 12 0"/></svg>Personal</button>
+  <button id="w-compact" data-tip="Quick command"><svg><use href="#i-compact"/></svg></button>
+  <button id="w-settings" data-tip="Settings" aria-haspopup="menu"><svg><use href="#i-settings"/></svg></button>
+  <button id="w-top" data-tip="Keep on top" aria-pressed="false"><svg><use href="#i-pin"/></svg></button>
+  <button id="w-full" data-tip="Fill the screen"><svg><use href="#i-full"/></svg></button>
+  <button id="w-hide" data-tip="Hide"><svg><use href="#i-hide"/></svg></button>
+  <button id="w-close" data-tip="Close; Jarvis keeps running"><svg><use href="#i-close"/></svg></button>
+</nav>
+
+<section id="transcript" class="panel" aria-label="Transcript">
+  <h2>CONVERSATION<span class="tools"><button id="t-clear" data-tip="Clear the transcript"><svg><use href="#i-clear"/></svg></button><button id="t-fold" data-tip="Collapse" aria-expanded="true"><svg><use href="#i-fold"/></svg></button></span></h2>
+  <div id="lines" role="log" aria-live="polite" tabindex="0"></div>
+  <button id="newer" hidden>NEW BELOW</button>
+</section>
+
+<aside id="right">
+  <section id="private-view" hidden>
+    <h2><span id="view-title"></span><button id="back-view" class="mini">Back</button></h2>
+    <div id="view-body" aria-live="polite"></div>
+  </section>
+  <section id="system" class="panel" aria-label="System">
+    <h2>SYSTEM<span class="tools"><button id="details" class="mini" aria-expanded="false">Details</button></span></h2>
+    <dl>
+      <div class="bar"><dt>CPU</dt><dd id="s-cpu">–</dd><i id="b-cpu"></i></div>
+      <div class="bar"><dt>MEMORY</dt><dd id="s-mem">–</dd><i id="b-mem"></i></div>
+      <div><dt>MODEL</dt><dd id="s-model">–</dd></div>
+      <div><dt>PROCESSING</dt><dd id="s-mode">–</dd></div>
+      <div><dt>LATENCY</dt><dd id="s-lat">–</dd></div>
+      <div><dt>VOICE</dt><dd id="s-voice">–</dd></div>
+      <div><dt>MICROPHONE</dt><dd id="s-mic">–</dd></div>
+      <div><dt>POWER</dt><dd id="s-power">–</dd></div>
+      <div><dt>UPTIME</dt><dd id="s-up">–</dd></div>
+    </dl>
+    <p id="own"><span>JARVIS ITSELF</span><span id="s-own">–</span></p>
+  </section>
+  <section id="now" class="panel" aria-label="Now">
+    <h2>NOW<span class="tools" id="n-tools"></span></h2>
+    <p id="n-target"></p>
+    <strong id="n-state">STANDBY</strong>
+    <p id="n-text">Ready.</p>
+    <i id="n-bar" hidden></i>
+    <ul id="n-tasks"></ul>
+  </section>
+  <button id="system-toggle" hidden>Show system</button>
+</aside>
+
+<div id="state" role="status">STANDBY</div>
+
+<div id="modes" role="group" aria-label="Modes">
+  <button id="m-hands" aria-pressed="false"><svg viewBox="0 0 20 20"><path d="M2 8v4m4-8v12m4-15v18m4-14v10m4-7v4"/></svg>Voice</button>
+  <button id="m-vision" aria-haspopup="menu"><svg viewBox="0 0 16 16"><path d="M1 8Q8 -2 15 8Q8 18 1 8Z"/><circle cx="8" cy="8" r="2.3"/></svg>Vision</button>
+  <button id="m-auto" aria-haspopup="menu"><svg viewBox="0 0 16 16"><circle cx="4" cy="4" r="2"/><circle cx="12" cy="12" r="2"/><path d="M6 4h5a2 2 0 0 1 0 4H5a2 2 0 0 0 0 4h5"/></svg>Routines</button>
+  <button id="m-home" data-tip="Return to the current task or standby"><svg viewBox="0 0 20 20"><path d="M2 9l8-7 8 7v9h-6v-6H8v6H2Z"/></svg>Home</button>
+</div>
+
+<section id="dock">
+  <div id="reply" hidden role="log" aria-live="polite" tabindex="0"></div>
+  <div id="approval" hidden role="alertdialog" aria-labelledby="a-q">
+    <h2>APPROVAL REQUIRED<span id="a-left"></span></h2>
+    <p id="a-q"></p>
+    <dl id="a-fields"></dl>
+    <div class="row"><button id="a-yes">CONFIRM</button><button id="a-edit">EDIT</button><button id="a-no">CANCEL</button></div>
+  </div>
+  <div id="chips" hidden></div>
+  <form id="box" autocomplete="off">
+    <canvas id="mini" aria-hidden="true"></canvas>
+    <button type="button" id="c-mic" data-tip="Wake word" aria-pressed="false"><svg><use href="#i-mic"/></svg></button>
+    <button type="button" id="c-add" data-tip="Attach" aria-haspopup="menu"><svg><use href="#i-plus"/></svg></button>
+    <textarea id="input" rows="1" placeholder="Type a command..." aria-label="Type a command" spellcheck="false"></textarea>
+    <button type="button" id="c-aloud" data-tip="Speak typed answers" aria-pressed="false"><svg><use href="#i-voice"/></svg></button>
+    <button type="submit" id="c-send" data-tip="Send"><svg><use href="#i-send"/></svg></button>
+  </form>
+  <p id="target"><span id="t-app"></span><span id="t-hint"></span></p>
+</section>
+
+<div id="menu" class="panel" role="menu" hidden></div>
+<div id="tip" role="tooltip" hidden></div>
+<p id="toast" role="status" hidden></p>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="i-compact" viewBox="0 0 16 16"><path d="M1.5 5.5h13v5h-13zM4 8h5"/></symbol>
+  <symbol id="i-settings" viewBox="0 0 16 16"><path d="M2 4.5h7M12.5 4.5H14M2 11.5h1.5M7 11.5h7"/><circle cx="10.75" cy="4.5" r="1.75"/><circle cx="5.25" cy="11.5" r="1.75"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 16 16"><path d="M3 2.5h10M8 13.5V5M4.75 8 8 4.75 11.25 8"/></symbol>
+  <symbol id="i-full" viewBox="0 0 16 16"><path d="M2.5 6V2.5H6M10 2.5h3.5V6M13.500 10v3.500H10M6 13.500H2.500V10"/></symbol>
+  <symbol id="i-hide" viewBox="0 0 16 16"><path d="M3 8h10"/></symbol>
+  <symbol id="i-close" viewBox="0 0 16 16"><path d="m3.500 3.500 9 9M12.500 3.500l-9 9"/></symbol>
+  <symbol id="i-clear" viewBox="0 0 16 16"><path d="M13 8a5 5 0 1 1-1.600-3.670M13 2.500v3h-3"/></symbol>
+  <symbol id="i-fold" viewBox="0 0 16 16"><path d="m4 10 4-4 4 4"/></symbol>
+  <symbol id="i-mic" viewBox="0 0 16 16"><rect x="6" y="1.750" width="4" height="7.500" rx="2"/><path d="M3.500 7.500a4.500 4.500 0 0 0 9 0M8 12v2.250"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 16 16"><path d="M8 3v10M3 8h10"/></symbol>
+  <symbol id="i-voice" viewBox="0 0 16 16"><path d="M2.500 6v4h2.500l3.500 3V3L5 6zM11 5.750a3.200 3.200 0 0 1 0 4.500M12.750 3.750a6 6 0 0 1 0 8.500"/></symbol>
+  <symbol id="i-send" viewBox="0 0 16 16"><path d="M8 13V3.500M4 7.250 8 3.250l4 4"/></symbol>
+  <symbol id="i-stop" viewBox="0 0 16 16"><path d="M4.500 4.500h7v7h-7z"/></symbol>
+</defs></svg>
+<script src="core.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

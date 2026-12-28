@@ -1,0 +1,31 @@
+name: YouTube report
+on:
+  schedule:
+    - cron: "7 16 * * *"   # 9:37 PM in India: starts early and waits for 10 PM, since GitHub runs late
+    - cron: "40 16 * * *"  # 10:10 PM: only sends if the first one never ran
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Print the report without sending it
+        type: boolean
+        default: true
+permissions:
+  contents: write
+concurrency: youtube-report
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 report.py ${{ inputs.dry_run && '--dry-run' || '' }}
+        env:
+          CHANNEL_ID: ${{ vars.CHANNEL_ID }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+      - name: Save tonight's totals
+        run: |
+          git config user.name youtube-report
+          git config user.email youtube-report@users.noreply.github.com
+          git add -A state.json
+          git diff --cached --quiet || (git commit -m "Totals" && git push)

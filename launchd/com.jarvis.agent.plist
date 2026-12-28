@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Template: scripts/install.sh fills in __APP__ and __LOGS__ and copies it to ~/Library/LaunchAgents. -->
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.jarvis.agent</string>
+    <!-- Jarvis.app's own launcher, so macOS treats the running Jarvis as the app (its name in
+         System Settings, its permissions) rather than as python3.14. -->
+    <key>ProgramArguments</key>
+    <array>
+        <string>__APP__/Contents/MacOS/Jarvis</string>
+    </array>
+    <!-- Lists it as "Jarvis" under System Settings > General > Login Items. -->
+    <key>AssociatedBundleIdentifiers</key>
+    <string>com.jarvis.assistant</string>
+    <key>RunAtLoad</key>
+    <true/>
+    <!-- Restart after a crash, but not after a clean stop. -->
+    <key>KeepAlive</key>
+    <dict>
+        <key>SuccessfulExit</key>
+        <false/>
+    </dict>
+    <!-- Wait 30 s between restarts so a permanent failure doesn't spin. -->
+    <key>ThrottleInterval</key>
+    <integer>30</integer>
+    <key>ProcessType</key>
+    <string>Interactive</string>
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PATH</key>
+        <string>/usr/bin:/bin:/usr/sbin:/sbin</string>
+        <key>PYTHONUNBUFFERED</key>
+        <string>1</string>
+        <!-- Models are downloaded by install.sh; don't hit the network on every start. -->
+        <key>HF_HUB_OFFLINE</key>
+        <string>1</string>
+    </dict>
+    <!-- Not in the project folder: it's on the Desktop, which macOS doesn't let launchd open before
+         Jarvis starts (the job fails with exit code 78). The launcher switches to the project itself. -->
+    <key>StandardOutPath</key>
+    <string>__LOGS__/jarvis.log</string>
+    <key>StandardErrorPath</key>
+    <string>__LOGS__/jarvis.log</string>
+</dict>
+</plist>

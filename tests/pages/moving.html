@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Moving things</title>
+<style>
+body { font: 15px -apple-system, sans-serif; margin: 24px; max-width: 760px; color: #222; background: #fff; }
+section { border: 1px solid #ccc; border-radius: 8px; padding: 12px 16px; margin: 12px 0; }
+h2 { font-size: 15px; margin: 0 0 8px; }
+button { font: inherit; padding: 5px 12px; margin: 2px 6px 2px 0; }
+li { padding: 4px 0; } li button { float: right; }
+#slide { position: relative; height: 40px; } #slide button { position: absolute; left: 0; transition: left .8s; }
+#long { height: 90px; overflow: auto; border: 1px solid #ddd; }
+#log { white-space: pre-wrap; font: 13px ui-monospace, monospace; }
+.big { font-size: 21px; }
+@media (prefers-color-scheme: dark) { body { color: #ddd; background: #1c1c1e; } }
+</style>
+</head>
+<body>
+<h1>Moving things</h1>
+<p>For trying demonstrations by hand: show something here, change the page with the buttons at the bottom, and have it repeated. Everything pressed is listed; nothing leaves this page.</p>
+
+<section><h2>Loads for a while</h2>
+Takes <input id="takes" type="number" value="2" min="0" step="0.5" style="width:4em" aria-label="Seconds it takes"> seconds:
+<button data-do="search">Search</button> <span id="results"></span></section>
+
+<section><h2>Greyed out at first</h2>
+<button data-do="check">Check</button><button id="go" data-do="log" disabled>Continue</button></section>
+
+<section><h2>Which row</h2>
+<ul id="rows"></ul></section>
+
+<section><h2>Two of the same</h2>
+<div role="toolbar" aria-label="Draft"><button data-do="log">Save</button></div>
+<div role="toolbar" aria-label="Copy"><button data-do="log">Save</button></div></section>
+
+<section><h2>Slides</h2><div id="slide"><button data-do="log">Catch</button></div></section>
+
+<section><h2>Out of view</h2><div id="long" tabindex="0"></div></section>
+
+<section><h2>Loses the first click</h2><button data-do="lossy">Open</button> <button data-do="lossy">Send</button> <span id="opened"></span></section>
+
+<section><h2>Pressed so far</h2><div id="log" aria-live="off"></div></section>
+
+<p>Change the page: <button data-do="shuffle">Shuffle the rows</button><button data-do="drop">Take Bob away</button><button data-do="move">Slide it</button><button data-do="big">Bigger</button><button data-do="rename">Rename Continue</button><button data-do="dialog">Dialog in 3 seconds</button></p>
+
+<script>
+const by = id => document.getElementById(id), after = f => setTimeout(f, 1000 * by("takes").value);
+let names = ["Alice", "Bob", "Cara", "Dan"], lost = {};
+function rows() {
+  by("rows").replaceChildren(...names.map(n => {
+    const li = document.createElement("li"), b = document.createElement("button");
+    li.append(n); b.textContent = "Delete"; b.dataset.do = "log"; b.dataset.of = n; li.append(b); return li;
+  }));
+}
+function button(text, what = "log") { const b = document.createElement("button"); b.textContent = text; b.dataset.do = what; return b; }
+const does = {
+  log() {},
+  search() { by("results").textContent = "Loading"; after(() => by("results").replaceChildren(button("Result"))); },
+  check() { by("go").disabled = true; after(() => by("go").disabled = false); },
+  lossy(b) { if (!lost[b.textContent]) { lost[b.textContent] = true; return; } lost[b.textContent] = false; document.title = "Opened " + new Date().toLocaleTimeString(); by("opened").textContent = document.title; },
+  shuffle() { names.sort(() => Math.random() - .5); rows(); },
+  drop() { names = names.filter(n => n !== "Bob"); rows(); },
+  move() { const b = by("slide").firstElementChild; b.style.left = b.style.left === "500px" ? "0px" : "500px"; },
+  big() { document.body.classList.toggle("big"); },
+  rename() { by("go").textContent = by("go").textContent === "Continue" ? "Continue to payment" : "Continue"; },
+  dialog() { setTimeout(() => alert("Something else wants your attention."), 3000); },
+};
+document.addEventListener("click", e => {
+  const b = e.target.closest("button[data-do]");
+  if (!b) return;
+  by("log").textContent += `${new Date().toLocaleTimeString()}  ${b.textContent}${b.dataset.of ? " " + b.dataset.of : ""}\n`;
+  does[b.dataset.do](b);
+});
+for (let i = 1; i <= 30; i++) { const p = document.createElement("p"); p.append(button("Item " + i)); by("long").append(p); }
+rows();
+</script>
+</body>
+</html>

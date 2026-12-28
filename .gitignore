@@ -1,0 +1,16 @@
+# Personal data, models and logs never belong in the repository
+data/
+logs/
+models/
+output/
+tmp/
+.checkpoints/
+J-checkpoints/
+*.npz
+.env
+.env.*
+
+.venv/
+__pycache__/
+*.pyc
+.DS_Store

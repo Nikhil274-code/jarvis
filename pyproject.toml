@@ -1,0 +1,39 @@
+[project]
+name = "jarvis"
+version = "0.1.0"
+requires-python = ">=3.14,<3.15"
+dependencies = [
+    "en-core-web-sm",
+    "misaki[en]>=0.9.4",
+    "mlx-vlm==0.8.3",  # jarvis/brain/gemma_mlx.py works around a 0.8.3 bug; recheck before upgrading
+    "mlx-whisper>=0.4.3",
+    "numpy>=2.5.5",
+    "onnxruntime>=1.32.0",
+    "openpyxl>=3.1.5",  # reading the open Excel file (jarvis/tools/sheets.py)
+    "openwakeword>=0.6",
+    "pandas>=3.1",
+    "pyobjc-framework-applicationservices>=13.1",
+    "pyobjc-framework-avfoundation>=13.1",
+    "pyobjc-framework-cocoa>=13.1",
+    "pyobjc-framework-contacts>=13.1",
+    "pyobjc-framework-eventkit>=13.1",
+    "pyobjc-framework-vision>=13.1",
+    "pyobjc-framework-webkit>=13.1",
+    "pyyaml>=6.0.4",
+    "scipy>=1.18.1",
+    "sounddevice>=0.5.6",
+]
+
+[tool.uv]
+# Jarvis is macOS-only (MLX, AppleScript); skip resolving Linux/Windows wheels.
+environments = ["sys_platform == 'darwin'"]
+# PyTorch isn't used: it came in through misaki's spaCy plugin (for a large English model Jarvis doesn't use,
+# only en_core_web_sm) and mlx-whisper (only its converter for OpenAI's original weights). Loaded at startup,
+# it cost ~140 MB idle and ~200 MB while working. Delete these lines and re-sync to bring them back.
+override-dependencies = [
+    "torch; sys_platform == 'never'",
+    "spacy-curated-transformers; sys_platform == 'never'",
+]
+
+[tool.uv.sources]
+en-core-web-sm = { url = "https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl" }

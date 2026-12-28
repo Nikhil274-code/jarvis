@@ -1,0 +1,94 @@
+{"said": "I have a picture for you to learn", "want": {"do": "give", "from": "panel"}}
+{"said": "here comes a sample photo of the thing", "want": {"do": "give", "from": "panel"}}
+{"said": "open the window where I can drop an image", "want": {"do": "give", "from": "panel"}}
+{"said": "the picture is on my clipboard, learn it", "want": {"do": "give", "from": "clipboard"}}
+{"said": "learn from what's in my clipboard, it's called blue chest", "want": {"do": "give", "from": "clipboard", "name": "blue chest"}}
+{"said": "I'll mark it on the screen for you", "want": {"do": "give", "from": "screen"}}
+{"said": "let me draw a box round the thing you should find", "want": {"do": "give", "from": "screen"}}
+{"said": "grab the screen right now, I'll pick it out in a second", "want": {"do": "give", "from": "now"}}
+{"said": "quick, hold this picture of the screen before it vanishes", "want": {"do": "give", "from": "now"}}
+{"said": "there's an image file of it in my downloads", "want": {"do": "give", "from": "file"}}
+{"said": "take this screenshot and tap it any time it turns up", "want": {"do": "give", "from": "panel", "each": "click"}}
+{"said": "I'll send you a picture, just say so when one like it comes", "want": {"do": "give", "from": "panel", "each": "tell"}}
+{"said": "I want you to see something first", "want": {"do": "give", "from": "unclear"}}
+{"said": "there's something I need to show you", "want": {"do": "give", "from": "unclear"}}
+{"said": "I'm going to show you how I sort these files", "want": {"do": "none"}}
+{"said": "let me show you the steps with my mouse", "want": {"do": "none"}}
+{"said": "watch what I click", "want": {"do": "none"}}
+{"said": "here is one more picture of it", "want": {"do": "more", "kind": "is"}}
+{"said": "it can look like this too", "want": {"do": "more", "kind": "is"}}
+{"said": "that's the same button on a dark page", "want": {"do": "more", "kind": "is"}}
+{"said": "take the one on the clipboard as another sample", "want": {"do": "more", "kind": "is", "from": "clipboard"}}
+{"said": "there's a fake one that looks nearly the same, don't fall for it", "want": {"do": "more", "kind": "not"}}
+{"said": "I'll show you one that you must leave alone", "want": {"do": "more", "kind": "not"}}
+{"said": "the grey one is a different thing, skip that", "want": {"do": "more", "kind": "not"}}
+{"said": "it comes in red and in green, both count", "want": {"do": "both"}}
+{"said": "either look is fine, keep the two", "want": {"do": "both"}}
+{"said": "nothing but exactly this one, same size and all", "want": {"do": "strict"}}
+{"said": "you're too generous, be pickier about it", "want": {"do": "strict"}}
+{"said": "it doesn't have to match that exactly", "want": {"do": "loose"}}
+{"said": "other sizes of it are fine as well", "want": {"do": "loose"}}
+{"said": "call that thing the silver key", "want": {"do": "name", "name": "silver key"}}
+{"said": "keep it under the name lucky star", "want": {"do": "name", "name": "lucky star"}}
+{"said": "store this picture as pay badge", "want": {"do": "name", "name": "pay badge"}}
+{"said": "the silver key should be called old key from now on", "want": {"do": "rename", "of": "silver key", "name": "old key"}}
+{"said": "try to find it now, but don't touch anything", "want": {"do": "try"}}
+{"said": "can you see it anywhere at the moment", "want": {"do": "try"}}
+{"said": "put a frame round every one you find", "want": {"do": "try"}}
+{"said": "check that the lucky star picture works", "want": {"do": "try", "of": "lucky star"}}
+{"said": "yes, correct, that is it", "want": {"do": "right"}}
+{"said": "exactly, you've got the proper one", "want": {"do": "right"}}
+{"said": "wrong one, that's something else", "want": {"do": "wrong"}}
+{"said": "not that, leave that thing out", "want": {"do": "wrong"}}
+{"said": "learn the one you've framed too", "want": {"do": "right"}}
+{"said": "press the silver key each time it comes up", "want": {"do": "look", "of": "silver key", "each": "click"}}
+{"said": "start hunting for the lucky star for ten minutes", "want": {"do": "look", "of": "lucky star"}}
+{"said": "give me a shout when the pay badge is there", "want": {"do": "look", "of": "pay badge", "each": "tell"}}
+{"said": "how often does the silver key come, keep a tally", "want": {"do": "look", "of": "silver key", "each": "count"}}
+{"said": "go and find that thing from yesterday's picture", "want": {"do": "look", "of": "yesterday"}}
+{"said": "which picture are you using at the moment", "want": {"do": "see"}}
+{"said": "what does the thing you're after look like", "want": {"do": "see"}}
+{"said": "open the lucky star so I can change its pictures", "want": {"do": "see", "of": "lucky star"}}
+{"said": "throw that picture away", "want": {"do": "forget"}}
+{"said": "you can delete the pay badge", "want": {"do": "forget", "of": "pay badge"}}
+{"said": "take back that last sample", "want": {"do": "undo"}}
+{"said": "it was better before that last picture", "want": {"do": "undo"}}
+{"said": "what things have I given you pictures of", "want": {"do": "list"}}
+{"said": "take a screenshot", "want": {"do": "none"}}
+{"said": "what's in this picture", "want": {"do": "none"}}
+{"said": "find me a photo of the Eiffel Tower", "want": {"do": "none"}}
+{"said": "show me my pictures from Goa", "want": {"do": "none"}}
+{"said": "copy that image to my desktop", "want": {"do": "none"}}
+{"said": "send Anna the photo I just took", "want": {"do": "none"}}
+{"said": "paste what I copied", "want": {"do": "none"}}
+{"said": "look for a cheap flight to Delhi", "want": {"do": "none"}}
+{"said": "do you recognise this song", "want": {"do": "none"}}
+{"said": "select all the text", "want": {"do": "none"}}
+{"said": "stop it", "want": {"do": "none"}}
+{"said": "click it whenever it comes up", "want": {"do": "none"}}
+{"said": "tell me each time one of those is there", "want": {"do": "none"}}
+{"said": "keep going for five more minutes", "want": {"do": "none"}}
+{"said": "how many so far", "want": {"do": "none"}}
+{"said": "what's on my clipboard is the thing to watch out for", "want": {"do": "give", "from": "clipboard"}}
+{"said": "I'd like to choose on the screen what you search for", "want": {"do": "give", "from": "screen"}}
+{"said": "let me pick the target myself", "want": {"do": "give", "from": "screen"}}
+{"said": "let me outline it on the screen", "want": {"do": "give", "from": "screen"}}
+{"said": "have a go at finding it", "want": {"do": "try"}}
+{"said": "give the picture a trial run", "want": {"do": "try"}}
+{"said": "right, try it out", "want": {"do": "try"}}
+{"said": "point at it on the screen", "want": {"do": "try"}}
+{"said": "where is it, mark it for me", "want": {"do": "try"}}
+{"said": "could you make it out on this page", "want": {"do": "try"}}
+{"said": "don't confuse it with this other sign", "want": {"do": "more", "kind": "not"}}
+{"said": "larger ones count too", "want": {"do": "loose"}}
+{"said": "no, you have the wrong thing", "want": {"do": "wrong"}}
+{"said": "that doesn't match at all", "want": {"do": "wrong"}}
+{"said": "empty the clipboard", "want": {"do": "none"}}
+{"said": "how many pictures are in that folder", "want": {"do": "none"}}
+{"said": "do you like this picture", "want": {"do": "none"}}
+{"said": "save the page I am on", "want": {"do": "none"}}
+{"said": "keep a tally of them", "want": {"do": "none"}}
+{"said": "this image shows the thing to find", "want": {"do": "give", "from": "panel"}}
+{"said": "take this picture, and ping me when it's on the screen", "want": {"do": "give", "from": "panel", "each": "tell"}}
+{"said": "this is what it's like in dark mode", "want": {"do": "more", "kind": "is"}}
+{"said": "small changes are okay", "want": {"do": "loose"}}

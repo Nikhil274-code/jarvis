@@ -1,0 +1,53 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>What Jarvis may learn</title>
+<style>
+:root { color-scheme: light dark; --line: color-mix(in srgb, CanvasText 14%, transparent); --soft: color-mix(in srgb, CanvasText 62%, transparent); --go: #1f7a4d; }
+@media (prefers-color-scheme: dark) { :root { --go: #57c08a; } }
+* { box-sizing: border-box; }
+body { font: 14px/1.45 -apple-system, sans-serif; margin: 0; background: Canvas; color: CanvasText; }
+header { position: sticky; top: 0; background: Canvas; padding: 18px 22px 12px; border-bottom: 1px solid var(--line); display: flex; align-items: baseline; gap: 14px; }
+h1 { font-size: 17px; margin: 0; flex: 1; text-wrap: balance; }
+main { padding: 6px 22px 40px; }
+section { padding: 16px 0; border-bottom: 1px solid var(--line); }
+h2 { font-size: 14px; margin: 0 0 8px; }
+.conflict h2::before { content: "Contradiction: "; color: #b3541e; }
+label { display: grid; grid-template-columns: 20px 1fr; gap: 8px; padding: 5px 0; align-items: start; }
+input[type=checkbox] { margin: 3px 0 0; }
+.did { color: var(--soft); overflow-wrap: anywhere; }
+.said { overflow-wrap: anywhere; }
+.bar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+button { font: inherit; padding: 5px 12px; border-radius: 7px; border: 1px solid var(--line); background: transparent; color: inherit; }
+button:hover { background: var(--line); }
+button:focus-visible, input:focus-visible { outline: 2px solid var(--go); outline-offset: 1px; }
+button.go { border-color: var(--go); color: var(--go); font-weight: 600; }
+button:disabled { opacity: .4; }
+.meant { flex: 1 1 260px; font: inherit; padding: 5px 9px; border-radius: 7px; border: 1px solid var(--line); background: transparent; color: inherit; }
+.empty { padding: 60px 0; text-align: center; color: var(--soft); }
+</style>
+<header><h1 id="count"></h1><button id="undo">Undo last</button></header><main id="list"></main>
+<script>
+const tell = m => window.webkit.messageHandlers.review.postMessage(JSON.stringify(m));
+const make = (tag, text, cls) => { const e = document.createElement(tag); if (text !== undefined) e.textContent = text; if (cls) e.className = cls; return e; };
+function show(data) {
+  const lines = data.groups.reduce((n, g) => n + g.rows.length, 0), list = document.getElementById("list");
+  document.getElementById("count").textContent = lines ? `Were these right? ${lines} left, in ${data.groups.length} groups` : "Nothing is waiting";
+  document.getElementById("undo").disabled = !data.undo;
+  list.replaceChildren();
+  if (!lines) list.append(make("p", "When something goes wrong and you put it right, it shows up here.", "empty"));
+  for (const g of data.groups) {
+    const s = make("section", undefined, g.conflict ? "conflict" : ""); s.append(make("h2", g.title));
+    const boxes = g.rows.map(r => {
+      const l = make("label"), b = make("input"), t = make("div"); b.type = "checkbox"; b.checked = !g.conflict;
+      t.append(make("div", `“${r.said}”` + (r.times > 1 ? ` (${r.times} times)` : ""), "said"), make("div", r.did, "did")); l.title = r.why; l.append(b, t); s.append(l); return b; });
+    const picked = () => g.rows.filter((r, i) => boxes[i].checked).flatMap(r => r.ids), bar = make("div", undefined, "bar");
+    const button = (text, answer, cls) => { const b = make("button", text, cls); b.onclick = () => picked().length && tell({ids: picked(), answer}); bar.append(b); return b; };
+    const all = [button("Right", "right", "go"), button("Wrong", "wrong")];
+    const meant = make("input", undefined, "meant"); meant.placeholder = "Or say what you meant, then press Return"; meant.setAttribute("aria-label", "What you meant");
+    meant.onkeydown = e => { if (e.key === "Enter" && meant.value.trim() && picked().length) tell({ids: picked(), answer: "meant", means: meant.value.trim()}); };
+    bar.append(meant); const gone = button("Delete", "forget"); gone.title = "Deletes these records for good";
+    let sure = false; gone.onclick = () => { if (!picked().length) return; if (!sure) { sure = true; gone.textContent = "Delete for good?"; setTimeout(() => { sure = false; gone.textContent = "Delete"; }, 4000); return; } tell({ids: picked(), answer: "forget"}); };
+    const fresh = () => { const none = !picked().length; [...all, meant, gone].forEach(b => b.disabled = none); }; boxes.forEach(b => b.onchange = fresh); fresh();
+    s.append(bar); list.append(s);
+  }
+}
+document.getElementById("undo").onclick = () => tell({undo: true});
+</script></html>

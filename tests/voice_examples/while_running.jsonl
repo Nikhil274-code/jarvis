@@ -1,0 +1,18 @@
+{"id": "w0", "running": ["playing back a showing, round 4 of 10"], "who": "user", "said": "stop", "effect": "stop now"}
+{"id": "w1", "running": ["playing back a showing, round 4 of 10"], "who": "user", "said": "pause", "effect": "pause"}
+{"id": "w2", "running": ["playing back a showing, round 4 of 10"], "who": "user", "said": "finish this round and then stop", "effect": "finish this one"}
+{"id": "w3", "running": ["playing back a showing, round 4 of 10"], "who": "user", "said": "how many rounds are left", "effect": "nothing"}
+{"id": "w4", "running": ["playing back a showing, round 4 of 10"], "who": "television", "said": "the train will stop at every station", "effect": "nothing"}
+{"id": "w5", "running": ["typing into TextEdit"], "who": "user", "said": "stop", "effect": "stop now"}
+{"id": "w6", "running": ["typing into TextEdit"], "who": "user", "said": "looks good so far", "effect": "nothing"}
+{"id": "w7", "running": ["scrolling Safari"], "who": "user", "said": "stop scrolling", "effect": "stop now"}
+{"id": "w8", "running": ["scrolling Safari"], "who": "user", "said": "faster", "effect": "nothing"}
+{"id": "w9", "running": ["tests on Desktop 3", "search for tents on Desktop 2"], "who": "user", "said": "cancel the tests", "effect": "stop one", "target": "tests on Desktop 3"}
+{"id": "w10", "running": ["tests on Desktop 3", "search for tents on Desktop 2"], "who": "user", "said": "stop everything", "effect": "stop all"}
+{"id": "w11", "running": ["tests on Desktop 3", "search for tents on Desktop 2"], "who": "user", "said": "what are you working on", "effect": "nothing"}
+{"id": "w12", "running": ["watching for a button", "timer for the rice"], "who": "user", "said": "cancel the timer for the rice", "effect": "stop one", "target": "timer for the rice"}
+{"id": "w13", "running": ["speaking an answer"], "who": "user", "said": "be quiet", "effect": "stop speaking"}
+{"id": "w14", "running": ["speaking an answer", "typing into TextEdit"], "who": "user", "said": "stop typing", "effect": "stop one", "target": "typing into TextEdit"}
+{"id": "w15", "running": ["dictating into Mail"], "who": "user", "said": "stop dictation", "effect": "stop now"}
+{"id": "w16", "running": ["dictating into Mail"], "who": "user", "said": "we stop for lunch at one", "effect": "nothing"}
+{"id": "w17", "running": ["a question is open: Call Dev on WhatsApp?"], "who": "user", "said": "no, leave it", "effect": "stop now"}

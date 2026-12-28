@@ -1,0 +1,161 @@
+# Jarvis settings. Sections are added as each phase is built.
+
+audio:
+  # Wake word and Whisper both expect 16 kHz mono.
+  sample_rate: 16000
+  # null = system default microphone. Otherwise a device name or index
+  # from `uv run python -m sounddevice`.
+  input_device: null
+  # Echo cancelling (macOS voice processing): the mic stops hearing Jarvis's own voice, so "hey jarvis" works
+  # while it talks at any volume. Off until checked with your voice (2026-12-10: built, not yet live-tested).
+  echo_cancel: false
+  # Let the Mac go to sleep by itself while Jarvis listens (jarvis/audio/power.py). An open microphone otherwise keeps it
+  # awake for good. While it sleeps "Jarvis" isn't heard, and timers, the phone and background work wait too.
+  # false = keep it awake, as it has always been.
+  allow_sleep: false
+
+wakeword:
+  model: hey_jarvis_v0.1
+  model_dir: models/wakeword
+  # Score 0–1 needed to wake. Raise if it wakes by itself, lower if it misses you.
+  # Tune with: uv run scripts/check_wake.py --scores
+  # This is the score of the "Jarvis" detector trained on your voice (scripts/train_my_voice.py, 2026-12-14).
+  # 0.5 let none of 26 minutes of other people's speech through, "Jarvis" included.
+  threshold: 0.5
+  # Consecutive 80 ms frames that must pass the threshold. 2 missed a real "hey jarvis" that
+  # peaked at 0.99 for a single frame; 1 caused no false wakes in a 2.5-minute test.
+  patience_frames: 1
+  # Trained on your voice by scripts/train_my_voice.py: only you saying "Jarvis" wakes Jarvis.
+  # null = the stock "hey jarvis" model instead, in anyone's voice (then set threshold to 0.5).
+  verifier: null   # after training: models/wakeword/my_jarvis.npz
+  # Stock-model score at which a frame is passed to the verifier. 0 = every frame: the stock model only knows
+  # "hey jarvis" and scores a plain "Jarvis" near 0.
+  verifier_threshold: 0.0
+
+recorder:
+  # Silero VAD score (0–1) that counts as speech.
+  speech_threshold: 0.5
+  # Give up if you don't start talking within this long after the wake word.
+  start_timeout_seconds: 5
+  # This much silence after you speak ends the recording. Raise to 0.8 if Jarvis cuts you off mid-sentence.
+  end_silence_seconds: 0.6
+  # When what you said so far trails off ("open WhatsApp and", "um"), Jarvis waits up to this much longer.
+  unfinished_extra_seconds: 0.9
+  max_seconds: 20
+
+stt:
+  # scripts/make_whisper_8bit.py makes an 8-bit copy; then use models/whisper-large-v3-turbo-8bit here:
+  # ~0.8 GB instead of ~1.5 GB, heard as well in tests (tmp/results/2026-12-10-whisper-8bit.txt).
+  model: mlx-community/whisper-large-v3-turbo
+  language: en
+  # Words Whisper should expect; "battery" was heard as "back" without this.
+  initial_prompt: "Jarvis, what's on my screen? How much battery do I have? Set the volume. Open Calculator, Safari, Spotify, Notes, Claude, ChatGPT. Set a timer for one minute. What's the weather? Pause the music. Put Chrome on the left half."
+
+brain:
+  backend: gemma_mlx
+  model: mlx-community/gemma-4-e4b-it-4bit
+  max_tokens: 400
+  # Sampling: 0 = always the most likely reply. On the 141 routing checks it picked the expected tool
+  # 133 times at 0, 130 at Gemma's default 1.0 (and the same request could go two ways at 1.0).
+  temperature: 0.0
+  text_temperature: 0.0
+  # Jokes, stories and poems, so they differ each time.
+  creative_temperature: 1.0
+  # Models are loaded when you say the wake word and freed after this long with no conversation.
+  idle_unload_seconds: 60
+  # Most tool calls the brain may chain for one request.
+  max_steps: 6
+  # Gemma first names the area a request belongs to (apps, messages, web, ...), then picks among that area's
+  # ~10 tools instead of all ~115 (jarvis/router.py). On the user's real requests: more right, ~0.1 s slower.
+  two_stage: true
+  # Gemma's 1.5 GB per-layer word table is read from the model file instead of held in memory: same replies,
+  # ~1.5 GB less, ~2 ms slower per word written (tmp/results/2026-12-11-ple-check.txt).
+  embedding_on_disk: true
+
+voice:
+  # elevenlabs (your designed voice, online; Kokoro takes over when offline), kokoro (natural, on the GPU),
+  # macos_say (built-in voice) or silent (print only). A new voice is one class in jarvis/voice/ plus this line.
+  # elevenlabs needs your API key in data/elevenlabs.json: {"api_key": "..."}; until then Kokoro speaks.
+  engine: kokoro
+  # "Jarvis Butler", designed 2026-12-18 (cool, detached, slow, refined English).
+  elevenlabs_voice_id: ""
+  # eleven_flash_v2_5: fastest (~75 ms model time); eleven_multilingual_v2: richer, slower.
+  elevenlabs_model: eleven_flash_v2_5
+  elevenlabs_speed: 1.0
+  kokoro_model: mlx-community/Kokoro-82M-bf16
+  # First letter is the accent (a = American, b = British), second the gender.
+  # e.g. bm_george, bm_lewis, bm_daniel, am_michael, am_onyx, am_adam, af_heart, bf_emma
+  # Several names are averaged; repeating one gives it more weight. Picked by ear 2026-12-19: mostly Daniel.
+  kokoro_voice: bm_daniel,bm_daniel,bm_daniel,bm_lewis
+  kokoro_speed: 0.88
+  # Light "AI assistant" polish on the voice (crisp tone, faint shimmer, small room). false = plain.
+  effect: true
+  cool_tone: true     # less chest warmth, for a cooler, more detached voice
+  macos_voice: null   # for macos_say. null = system default; list voices with: say -v '?'
+  rate: 190           # for macos_say, words per minute
+
+conversation:
+  # After each reply Jarvis listens this long for a follow-up without "Jarvis". 0 turns it off.
+  # 6 s often ran out while you were still thinking, so the next question needed the wake word again.
+  follow_up_seconds: 10
+  # Say "Jarvis" while Jarvis is talking to cut it off and ask something new.
+  barge_in: true
+  # Wake score needed while Jarvis is talking. With echo cancelling on (2026-12-10 live test) your
+  # "hey jarvis" over a long reply peaked at 0.20-0.24 and Jarvis's own voice at 0.00-0.01; it was 0.35.
+  # Jarvis's own voice scores 0.48 when it says "Jarvis", which keeps the normal threshold.
+  # 2026-12-14: the "Jarvis" detector gives Jarvis's own voice at most 0.15 when it isn't saying its name.
+  barge_in_threshold: 0.3
+  # After the day's first answer, Jarvis gives the weather, today's calendar and reminders due.
+  daily_briefing: true
+
+confirm:
+  # How long Jarvis waits for your spoken yes/no before cancelling the action.
+  answer_timeout_seconds: 6
+  # Before something that can't be taken back (sending, deleting, running a command), a bare "yes" could be anybody's in the room:
+  # Jarvis then says "Say it with my name.", and "Jarvis, yes" goes through. Said that way at once, there is no second question.
+  # It isn't proof that it was you. false = a bare yes is enough, as before.
+  with_my_name: true
+
+tools:
+  allowed_read_folders: [~/Desktop, ~/Documents, ~/Downloads]
+
+flights:
+  # Where "find flights to Prague" flies from when no city is said (you said Indira Gandhi International).
+  home_airport: Delhi
+weather:
+  # Your city, used when you ask for the weather without naming a place. null = Jarvis asks.
+  location: New Delhi
+  units: celsius   # or fahrenheit
+
+ui:
+  # Floating orb (top-left, click-through) and a menu-bar icon. false = no UI, voice only.
+  enabled: true
+  # rings, glass or halo. The menu-bar icon's "Orb style" menu switches it live and saves it here.
+  orb_style: glass
+  size: 180   # orb window size in points
+  # Jarvis's own window (menu bar: Open Jarvis) and the quick command (a shortcut from any app). false = neither.
+  window: true
+demonstrations:   # "watch me", "that's it, start" (jarvis/demo)
+  # Ends a playing at once, whatever Jarvis is doing. A key, or keys joined with +, e.g. ctrl+option+period.
+  stop_key: escape
+  # What happens when you touch the keyboard or mouse while something is played: pause, or carry_on.
+  when_you_touch: pause
+  # Wait for a thing to come up, and press it each time (docs/WATCH.md). Off until it has been finished and tried on every kind of screen.
+  watch_for: false
+  # "Click this whenever it appears" never clicks by itself in these apps, by bundle id; Roblox is always one of them, as it bans accounts for it.
+  not_in: []
+# One phrase, several actions, one yes (jarvis/tools/routines.py). Each step is a tool and its arguments;
+# "{time}" is the time said with the phrase ("good night, wake me at 7") and is skipped when none was said.
+routines:
+  work mode:
+    say: [work mode, start work mode, time to work, lets work, let's work]
+    steps:
+      - open_app: {name: Visual Studio Code}
+      - open_app: {name: Google Chrome}
+      - media_control: {action: play}
+  good night:
+    say: [good night, goodnight, night mode, going to sleep, im going to sleep, i'm going to sleep]
+    steps:
+      - media_control: {action: pause}
+      - set_alarm: {time: "{time}"}
+      - sleep_display: {}

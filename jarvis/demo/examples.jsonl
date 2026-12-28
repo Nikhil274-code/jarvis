@@ -1,0 +1,1520 @@
+{"state": "shown", "said": "enter everybody from the members file", "want": {"do": "go", "source": "members file"}}
+{"state": "shown", "said": "the birthdays spreadsheet has the rest, type those in", "want": {"do": "go", "source": "birthdays spreadsheet"}}
+{"state": "shown", "said": "next ones are in the text document named herbs", "want": {"do": "go", "source": "text document named herbs"}}
+{"state": "shown", "said": "take one line at a time off the clipboard", "want": {"do": "go", "source": "clipboard"}}
+{"state": "shown", "said": "work through my recipe list doing that", "want": {"do": "go", "source": "recipe list"}}
+{"state": "shown", "said": "for every client in the clients table do the same", "want": {"do": "go", "source": "clients table"}}
+{"state": "shown", "said": "swap milk for each word in the word list as you go", "want": {"do": "go", "source": "word list"}}
+{"state": "shown", "said": "put in the numbers from the second column", "want": {"do": "go", "source": "second column"}}
+{"state": "shown", "said": "I've got the prices in tariff dot csv, do those", "want": {"do": "go", "source": "tariff dot csv"}}
+{"state": "shown", "said": "each round should use the next title from the films sheet", "want": {"do": "go", "source": "films sheet"}}
+{"state": "shown", "said": "get the codes out of the voucher document and enter them", "want": {"do": "go", "source": "voucher document"}}
+{"state": "shown", "said": "there is a list open in Numbers, go down that", "want": {"do": "go", "source": "list open in Numbers"}}
+{"state": "shown", "said": "use the selected cells for this", "want": {"do": "go", "source": "selected cells"}}
+{"state": "shown", "said": "here's the thing, the staff directory has forty people, do it for each", "want": {"do": "go", "source": "staff directory"}}
+{"state": "shown", "said": "type in all the cities of the travel plan", "want": {"do": "go", "source": "travel plan"}}
+{"state": "shown", "said": "the others are in the file I just downloaded", "want": {"do": "go", "source": "file I just downloaded"}}
+{"state": "shown", "said": "do it with red, blue and green", "want": {"do": "go", "source": "red, blue and green"}}
+{"state": "shown", "said": "now with onions, then leeks, then garlic", "want": {"do": "go", "source": "onions, then leeks, then garlic"}}
+{"state": "shown", "said": "same again using the stock table from the workbook", "want": {"do": "go", "source": "stock table from the workbook"}}
+{"state": "shown", "said": "grab the next serial number from the inventory log every time and do it", "want": {"do": "go", "source": "inventory log"}}
+{"state": "shown", "said": "the names are in what I copied", "want": {"do": "go", "source": "what I copied"}}
+{"state": "shown", "said": "would you fill in the ones from my old diary table", "want": {"do": "go", "source": "old diary table"}}
+{"state": "shown", "said": "start with the addresses on the mailing list", "want": {"do": "go", "source": "mailing list"}}
+{"state": "shown", "said": "instead of the milk use whatever the grocery file says", "want": {"do": "go", "source": "grocery file"}}
+{"state": "shown", "said": "one time for each row of the exports tab", "want": {"do": "go", "source": "exports tab"}}
+{"state": "shown", "said": "use the row underneath every time and go", "want": {"do": "go", "op": "rows"}}
+{"state": "shown", "said": "do it for the next line down each time", "want": {"do": "go", "op": "rows"}}
+{"state": "shown", "said": "four rounds, I'm keeping the file open to compare", "want": {"do": "go", "times": 4}}
+{"state": "shown", "said": "do that four times while I read the document", "want": {"do": "go", "times": 4}}
+{"state": "shown", "said": "rename the sheet to March", "want": {"do": "none"}}
+{"state": "shown", "said": "the table has a wrong number in it", "want": {"do": "none"}}
+{"state": "shown", "said": "who sent me that list", "want": {"do": "none"}}
+{"state": "shown", "said": "print the contacts file", "want": {"do": "none"}}
+{"state": "shown", "said": "what's in my downloads folder", "want": {"do": "none"}}
+{"state": "shown", "said": "close the spreadsheet", "want": {"do": "none"}}
+{"state": "shown", "said": "is the report finished yet do you think Anna sent it", "want": {"do": "none"}}
+{"state": "shown", "said": "is my phone charged", "want": {"do": "none"}}
+{"state": "shown", "said": "play the album from yesterday again", "want": {"do": "none"}}
+{"state": "shown", "said": "unsend that text to Maria", "want": {"do": "none"}}
+{"state": "shown", "said": "what does iterate mean", "want": {"do": "none"}}
+{"state": "shown", "said": "turn it down a bit it's too loud", "want": {"do": "none"}}
+{"state": "shown", "said": "book a table for two tonight", "want": {"do": "none"}}
+{"state": "shown", "said": "tell Sam I'll be late", "want": {"do": "none"}}
+{"state": "shown", "said": "for as long as it says uploading", "want": {"do": "go", "until": "disappears", "what": "uploading"}}
+{"state": "shown", "said": "while uploading is still up there keep it going", "want": {"do": "go", "until": "disappears", "what": "uploading"}}
+{"state": "shown", "said": "as long as you can see draft in the corner carry on", "want": {"do": "go", "until": "disappears", "what": "draft"}}
+{"state": "shown", "said": "when there isn't a retry button any more that's the end of it", "want": {"do": "go", "until": "disappears", "what": "retry"}}
+{"state": "shown", "said": "until continue can be clicked", "want": {"do": "go", "until": "enabled", "what": "continue"}}
+{"state": "shown", "said": "till the continue button comes alive", "want": {"do": "go", "until": "enabled", "what": "continue"}}
+{"state": "shown", "said": "go on until continue stops being grey", "want": {"do": "go", "until": "enabled", "what": "continue"}}
+{"state": "shown", "said": "until send lights up", "want": {"do": "go", "until": "enabled", "what": "send"}}
+{"state": "shown", "said": "till it reads all set", "want": {"do": "go", "until": "appears", "what": "all set"}}
+{"state": "shown", "said": "all set on the screen means you're done", "want": {"do": "go", "until": "appears", "what": "all set"}}
+{"state": "shown", "said": "should failed come up anywhere, quit there", "want": {"do": "go", "until": "appears", "what": "failed"}}
+{"state": "shown", "said": "till nothing is left to do in the list", "want": {"do": "go", "until": "content"}}
+{"state": "shown", "said": "all the way to the final entry", "want": {"do": "go", "until": "content"}}
+{"state": "shown", "said": "every item there is", "want": {"do": "go", "until": "content"}}
+{"state": "shown", "said": "until you've run through all the pages", "want": {"do": "go", "until": "content"}}
+{"state": "shown", "said": "until the inbox is empty", "want": {"do": "go", "until": "content"}}
+{"state": "shown", "said": "until Preview is closed", "want": {"do": "go", "until": "app", "what": "Preview"}}
+{"state": "shown", "said": "when Preview launches that's your sign to finish", "want": {"do": "go", "until": "app", "what": "Preview"}}
+{"state": "shown", "said": "until it looks nice", "want": {"do": "go", "until": "unclear"}}
+{"state": "shown", "said": "till everyone is satisfied", "want": {"do": "go", "until": "unclear"}}
+{"state": "shown", "said": "until the weather gets better", "want": {"do": "go", "until": "unclear"}}
+{"state": "shown", "said": "as long as it makes sense", "want": {"do": "go", "until": "unclear"}}
+{"state": "shown", "said": "until you hear me say so", "want": {"do": "go", "until": "user"}}
+{"state": "shown", "said": "I'll let you know when it's enough", "want": {"do": "go", "until": "user"}}
+{"state": "shown", "said": "twenty five at the very most, fewer if warning shows up", "want": {"do": "go", "times": 25, "until": "appears", "what": "warning"}}
+{"state": "shown", "said": "twenty minutes or till it says closed, whichever comes first", "want": {"do": "go", "seconds": 1200, "until": "appears", "what": "closed"}}
+{"state": "shown", "said": "fifteen or as many as there are", "want": {"do": "go", "times": 15, "until": "content"}}
+{"state": "shown", "said": "half an hour, less if the list runs out", "want": {"do": "go", "seconds": 1800, "until": "content"}}
+{"state": "playing", "said": "for as long as it says uploading", "want": {"do": "change", "until": "disappears", "what": "uploading"}}
+{"state": "playing", "said": "while uploading is still up there keep it going", "want": {"do": "change", "until": "disappears", "what": "uploading"}}
+{"state": "playing", "said": "as long as you can see draft in the corner carry on", "want": {"do": "change", "until": "disappears", "what": "draft"}}
+{"state": "playing", "said": "when there isn't a retry button any more that's the end of it", "want": {"do": "change", "until": "disappears", "what": "retry"}}
+{"state": "playing", "said": "until continue can be clicked", "want": {"do": "change", "until": "enabled", "what": "continue"}}
+{"state": "playing", "said": "till the continue button comes alive", "want": {"do": "change", "until": "enabled", "what": "continue"}}
+{"state": "playing", "said": "go on until continue stops being grey", "want": {"do": "change", "until": "enabled", "what": "continue"}}
+{"state": "playing", "said": "until send lights up", "want": {"do": "change", "until": "enabled", "what": "send"}}
+{"state": "playing", "said": "till it reads all set", "want": {"do": "change", "until": "appears", "what": "all set"}}
+{"state": "playing", "said": "all set on the screen means you're done", "want": {"do": "change", "until": "appears", "what": "all set"}}
+{"state": "playing", "said": "should failed come up anywhere, quit there", "want": {"do": "change", "until": "appears", "what": "failed"}}
+{"state": "playing", "said": "till nothing is left to do in the list", "want": {"do": "change", "until": "content"}}
+{"state": "playing", "said": "all the way to the final entry", "want": {"do": "change", "until": "content"}}
+{"state": "playing", "said": "every item there is", "want": {"do": "change", "until": "content"}}
+{"state": "playing", "said": "until you've run through all the pages", "want": {"do": "change", "until": "content"}}
+{"state": "playing", "said": "until the inbox is empty", "want": {"do": "change", "until": "content"}}
+{"state": "playing", "said": "until Preview is closed", "want": {"do": "change", "until": "app", "what": "Preview"}}
+{"state": "playing", "said": "when Preview launches that's your sign to finish", "want": {"do": "change", "until": "app", "what": "Preview"}}
+{"state": "playing", "said": "until it looks nice", "want": {"do": "change", "until": "unclear"}}
+{"state": "playing", "said": "till everyone is satisfied", "want": {"do": "change", "until": "unclear"}}
+{"state": "playing", "said": "until the weather gets better", "want": {"do": "change", "until": "unclear"}}
+{"state": "playing", "said": "as long as it makes sense", "want": {"do": "change", "until": "unclear"}}
+{"state": "playing", "said": "until you hear me say so", "want": {"do": "change", "until": "user"}}
+{"state": "playing", "said": "I'll let you know when it's enough", "want": {"do": "change", "until": "user"}}
+{"state": "playing", "said": "twenty five at the very most, fewer if warning shows up", "want": {"do": "change", "times": 25, "until": "appears", "what": "warning"}}
+{"state": "playing", "said": "twenty minutes or till it says closed, whichever comes first", "want": {"do": "change", "seconds": 1200, "until": "appears", "what": "closed"}}
+{"state": "playing", "said": "fifteen or as many as there are", "want": {"do": "change", "times": 15, "until": "content"}}
+{"state": "playing", "said": "half an hour, less if the list runs out", "want": {"do": "change", "seconds": 1800, "until": "content"}}
+{"state": "shown", "said": "forty five seconds of that", "want": {"do": "go", "seconds": 45}}
+{"state": "shown", "said": "five minutes' worth please", "want": {"do": "go", "seconds": 300}}
+{"state": "shown", "said": "that for five minutes", "want": {"do": "go", "seconds": 300}}
+{"state": "shown", "said": "until the bar is full", "want": {"do": "go", "until": "complete"}}
+{"state": "shown", "said": "till it reaches a hundred percent", "want": {"do": "go", "until": "complete"}}
+{"state": "paused", "said": "go ahead again but just until approved is showing", "want": {"do": "resume", "until": "appears", "what": "approved"}}
+{"state": "paused", "said": "carry on to the end of the list", "want": {"do": "resume", "until": "content"}}
+{"state": "paused", "said": "keep going till apply can be pressed", "want": {"do": "resume", "until": "enabled", "what": "apply"}}
+{"state": "", "said": "run the backup check until it says finished", "want": {"do": "run", "name": "backup check", "until": "appears", "what": "finished"}}
+{"state": "", "said": "backup check now and quit once finished is there", "want": {"do": "run", "name": "backup check", "until": "appears", "what": "finished"}}
+{"state": "", "said": "backup check please, stop once pending has gone", "want": {"do": "run", "name": "backup check", "until": "disappears", "what": "pending"}}
+{"state": "", "said": "backup check for fifteen minutes or until there's nothing left", "want": {"do": "run", "name": "backup check", "seconds": 900, "until": "content"}}
+{"state": "", "said": "do the backup check, gently", "want": {"do": "run", "name": "backup check", "pace": "down"}}
+{"state": "", "said": "backup check but take your time", "want": {"do": "run", "name": "backup check", "pace": "down"}}
+{"state": "", "said": "it's Monday, backup check time", "want": {"do": "run", "name": "backup check"}}
+{"state": "", "said": "backup check my friend", "want": {"do": "run", "name": "backup check"}}
+{"state": "", "said": "that backup thing, do it", "want": {"do": "run", "name": "backup check"}}
+{"state": "", "said": "the usual backup check please", "want": {"do": "run", "name": "backup check"}}
+{"state": "", "said": "what have I taught you", "want": {"do": "list"}}
+{"state": "", "said": "which ones did I save", "want": {"do": "list"}}
+{"state": "", "said": "what tasks do you know", "want": {"do": "list"}}
+{"state": "", "said": "anything saved from before", "want": {"do": "list"}}
+{"state": "", "said": "I no longer need the backup check", "want": {"do": "delete", "name": "backup check"}}
+{"state": "", "said": "lose the backup check for good", "want": {"do": "delete", "name": "backup check"}}
+{"state": "", "said": "unlearn the backup check", "want": {"do": "delete", "name": "backup check"}}
+{"state": "", "said": "begin watching what I do", "want": {"do": "watch"}}
+{"state": "", "said": "I'll do it now and you take it in", "want": {"do": "watch"}}
+{"state": "", "said": "capture what I click from here", "want": {"do": "watch"}}
+{"state": "", "said": "right I'm starting, have a look", "want": {"do": "watch"}}
+{"state": "", "said": "let me go through it once for you", "want": {"do": "watch"}}
+{"state": "", "said": "I want you to pick this up from me", "want": {"do": "watch"}}
+{"state": "", "said": "start learning Spanish with me", "want": {"do": "none"}}
+{"state": "", "said": "record my voice", "want": {"do": "none"}}
+{"state": "", "said": "what did I do yesterday", "want": {"do": "none"}}
+{"state": "", "said": "my back hurts", "want": {"do": "none"}}
+{"state": "", "said": "watch out for the rain", "want": {"do": "none"}}
+{"state": "", "said": "I need a new timesheet template", "want": {"do": "none"}}
+{"state": "", "said": "look at this photo", "want": {"do": "none"}}
+{"state": "", "said": "fill the kettle", "want": {"do": "none"}}
+{"state": "", "said": "how do I export a photo", "want": {"do": "none"}}
+{"state": "", "said": "remind me to do the inventory", "want": {"do": "none"}}
+{"state": "watching", "said": "and that's everything", "want": {"do": "done"}}
+{"state": "watching", "said": "so, like that", "want": {"do": "done"}}
+{"state": "watching", "said": "that's the whole thing", "want": {"do": "done"}}
+{"state": "watching", "said": "I'm through", "want": {"do": "done"}}
+{"state": "watching", "said": "right, end of it", "want": {"do": "done"}}
+{"state": "watching", "said": "complete", "want": {"do": "done"}}
+{"state": "watching", "said": "there you have it", "want": {"do": "done"}}
+{"state": "watching", "said": "that's how I do it", "want": {"do": "done"}}
+{"state": "watching", "said": "now it's your go", "want": {"do": "go"}}
+{"state": "watching", "said": "you do the next ones", "want": {"do": "go"}}
+{"state": "watching", "said": "that's one, take care of the rest", "want": {"do": "go"}}
+{"state": "watching", "said": "your move", "want": {"do": "go"}}
+{"state": "watching", "said": "now you", "want": {"do": "go"}}
+{"state": "watching", "said": "alright take it from here", "want": {"do": "go"}}
+{"state": "watching", "said": "that's the first, eight more like it", "want": {"do": "go", "times": 8}}
+{"state": "watching", "said": "like so, and keep at it till unread is gone", "want": {"do": "go", "until": "disappears", "what": "unread"}}
+{"state": "watching", "said": "so that's it, now you until welcome shows", "want": {"do": "go", "until": "appears", "what": "welcome"}}
+{"state": "watching", "said": "and now you, until it feels finished", "want": {"do": "go", "until": "unclear"}}
+{"state": "watching", "said": "hm which one was it", "want": {"do": "none"}}
+{"state": "watching", "said": "I'm still at it, hold off", "want": {"do": "none"}}
+{"state": "watching", "said": "I haven't got to the end yet", "want": {"do": "none"}}
+{"state": "watching", "said": "excuse me, phone", "want": {"do": "none"}}
+{"state": "watching", "said": "where did that menu go", "want": {"do": "none"}}
+{"state": "watching", "said": "one moment, wrong window", "want": {"do": "none"}}
+{"state": "watching", "said": "sorry not talking to you", "want": {"do": "none"}}
+{"state": "watching", "said": "don't begin yet", "want": {"do": "none"}}
+{"state": "watching", "said": "let me think", "want": {"do": "none"}}
+{"state": "watching", "said": "let me begin the showing afresh", "want": {"do": "watch"}}
+{"state": "watching", "said": "oops, scrap that take, I'll start again", "want": {"do": "watch"}}
+{"state": "watching", "said": "never mind the whole showing", "want": {"do": "drop"}}
+{"state": "watching", "said": "stop looking, forget it", "want": {"do": "drop"}}
+{"state": "watching", "said": "that's it, remember it as backup check", "want": {"do": "save", "name": "backup check"}}
+{"state": "shown", "said": "off you pop", "want": {"do": "go"}}
+{"state": "shown", "said": "get cracking", "want": {"do": "go"}}
+{"state": "shown", "said": "do your thing", "want": {"do": "go"}}
+{"state": "shown", "said": "you take care of the clicking from now on", "want": {"do": "go"}}
+{"state": "shown", "said": "I'm tired, you do it", "want": {"do": "go"}}
+{"state": "shown", "said": "the rest is yours", "want": {"do": "go"}}
+{"state": "shown", "said": "please continue with the others", "want": {"do": "go"}}
+{"state": "shown", "said": "your turn mate", "want": {"do": "go"}}
+{"state": "shown", "said": "carry it on for me", "want": {"do": "go"}}
+{"state": "shown", "said": "mind doing the remaining ones", "want": {"do": "go"}}
+{"state": "shown", "said": "now you try", "want": {"do": "go"}}
+{"state": "shown", "said": "one time and then I'll look", "want": {"do": "go", "times": 1}}
+{"state": "shown", "said": "another one of those please", "want": {"do": "go", "times": 1}}
+{"state": "shown", "said": "a single round please", "want": {"do": "go", "times": 1}}
+{"state": "shown", "said": "there are ten in total and I did one, so nine for you", "want": {"do": "go", "times": 9}}
+{"state": "shown", "said": "half a dozen, and slowly", "want": {"do": "go", "times": 6, "pace": "down"}}
+{"state": "shown", "said": "later", "want": {"do": "none"}}
+{"state": "shown", "said": "not yet", "want": {"do": "none"}}
+{"state": "shown", "said": "wait until I'm back from lunch", "want": {"do": "none"}}
+{"state": "shown", "said": "I'll say when", "want": {"do": "none"}}
+{"state": "shown", "said": "hang on before you start", "want": {"do": "none"}}
+{"state": "shown", "said": "don't do anything with it for now", "want": {"do": "none"}}
+{"state": "shown", "said": "leave it be for the moment", "want": {"do": "none"}}
+{"state": "shown", "said": "that was only so you know", "want": {"do": "none"}}
+{"state": "shown", "said": "would it be dangerous to do that a lot", "want": {"do": "none"}}
+{"state": "shown", "said": "don't press anything yourself, it costs money", "want": {"do": "none"}}
+{"state": "shown", "said": "I'll give you the signal", "want": {"do": "none"}}
+{"state": "shown", "said": "maybe tomorrow", "want": {"do": "none"}}
+{"state": "shown", "said": "what did I show you", "want": {"do": "show"}}
+{"state": "shown", "said": "say back the steps", "want": {"do": "show"}}
+{"state": "shown", "said": "which clicks have you noted", "want": {"do": "show"}}
+{"state": "shown", "said": "list what you saw", "want": {"do": "show"}}
+{"state": "shown", "said": "walk me through what you learned", "want": {"do": "show"}}
+{"state": "shown", "said": "bin it, I was just trying", "want": {"do": "drop"}}
+{"state": "shown", "said": "get rid of what I showed", "want": {"do": "drop"}}
+{"state": "shown", "said": "forget that one, it was a mistake", "want": {"do": "drop"}}
+{"state": "shown", "said": "keep it in mind as tea round", "want": {"do": "save", "name": "tea round"}}
+{"state": "shown", "said": "store that, it's called tea round", "want": {"do": "save", "name": "tea round"}}
+{"state": "shown", "said": "how come it quit early", "want": {"do": "status", "aspect": "why"}}
+{"state": "shown", "said": "look, I'll do it differently", "want": {"do": "watch"}}
+{"state": "shown", "said": "here is another way, watch", "want": {"do": "watch"}}
+{"state": "shown", "said": "the milk bit isn't necessary", "want": {"do": "edit", "op": "remove", "step": 2}}
+{"state": "shown", "said": "you can drop the typing for good", "want": {"do": "edit", "op": "remove", "step": 2}}
+{"state": "shown", "said": "nothing but the next click please", "want": {"do": "edit", "op": "only", "step": 4}}
+{"state": "shown", "said": "I just want the click on next, none of the others", "want": {"do": "edit", "op": "only", "step": 4}}
+{"state": "shown", "said": "keep the typing and lose the rest", "want": {"do": "edit", "op": "only", "step": 2}}
+{"state": "shown", "said": "make it begin where the text gets typed", "want": {"do": "edit", "op": "from", "step": 2}}
+{"state": "shown", "said": "new entry shouldn't be the start, the typing should", "want": {"do": "edit", "op": "from", "step": 2}}
+{"state": "shown", "said": "the ones before next can go, begin there", "want": {"do": "edit", "op": "from", "step": 4}}
+{"state": "shown", "said": "finish each round at the tab", "want": {"do": "edit", "op": "until", "step": 3}}
+{"state": "shown", "said": "the first three will do", "want": {"do": "edit", "op": "until", "step": 3}}
+{"state": "shown", "said": "no further than the tab key", "want": {"do": "edit", "op": "until", "step": 3}}
+{"state": "shown", "said": "next should be the last thing in a round", "want": {"do": "edit", "op": "until", "step": 4}}
+{"state": "shown", "said": "give done a bit more time", "want": {"do": "edit", "op": "longer", "step": 5}}
+{"state": "shown", "said": "you hit done too early", "want": {"do": "edit", "op": "longer", "step": 5}}
+{"state": "shown", "said": "the tab comes too soon, hold back there", "want": {"do": "edit", "op": "longer", "step": 3}}
+{"state": "shown", "said": "be more patient before the tab", "want": {"do": "edit", "op": "longer", "step": 3}}
+{"state": "shown", "said": "three more seconds before next", "want": {"do": "edit", "op": "longer", "step": 4, "seconds": 3}}
+{"state": "shown", "said": "once new entry is clicked let the page finish loading", "want": {"do": "edit", "op": "wait", "step": 1}}
+{"state": "shown", "said": "after new entry don't go on before it has loaded", "want": {"do": "edit", "op": "wait", "step": 1}}
+{"state": "shown", "said": "no need to dawdle before next", "want": {"do": "edit", "op": "shorter", "step": 4}}
+{"state": "shown", "said": "the gap ahead of next was only me yawning", "want": {"do": "edit", "op": "shorter", "step": 4}}
+{"state": "shown", "said": "you're slow at step four", "want": {"do": "edit", "op": "shorter", "step": 4}}
+{"state": "shown", "said": "I was hesitating at the milk, you can be quick there", "want": {"do": "edit", "op": "shorter", "step": 2}}
+{"state": "shown", "said": "let me show the next part again", "want": {"do": "edit", "op": "redo", "step": 4}}
+{"state": "shown", "said": "I'll do the next click over, watch", "want": {"do": "edit", "op": "redo", "step": 4}}
+{"state": "shown", "said": "that click on next was wrong, here is how", "want": {"do": "edit", "op": "redo", "step": 4}}
+{"state": "shown", "said": "I want to record the final step anew", "want": {"do": "edit", "op": "redo", "step": 5}}
+{"state": "shown", "said": "use what I do now in place of the last step", "want": {"do": "edit", "op": "redo", "step": 5}}
+{"state": "shown", "said": "it has to move to the following line each time", "want": {"do": "edit", "op": "rows"}}
+{"state": "shown", "said": "don't stay on one row, go down", "want": {"do": "edit", "op": "rows"}}
+{"state": "shown", "said": "a new entry every round, not that one again", "want": {"do": "edit", "op": "rows"}}
+{"state": "shown", "said": "stick to this row", "want": {"do": "edit", "op": "same"}}
+{"state": "shown", "said": "never move on to the next line", "want": {"do": "edit", "op": "same"}}
+{"state": "shown", "said": "it was better the way it was", "want": {"do": "undo"}}
+{"state": "shown", "said": "return the part you removed", "want": {"do": "undo"}}
+{"state": "shown", "said": "revert my last correction", "want": {"do": "undo"}}
+{"state": "shown", "said": "I liked it before I changed it", "want": {"do": "undo"}}
+{"state": "shown", "said": "that change was wrong, take it back", "want": {"do": "undo"}}
+{"state": "playing", "said": "the milk bit isn't necessary", "want": {"do": "edit", "op": "remove", "step": 2}}
+{"state": "playing", "said": "you can drop the typing for good", "want": {"do": "edit", "op": "remove", "step": 2}}
+{"state": "playing", "said": "nothing but the next click please", "want": {"do": "edit", "op": "only", "step": 4}}
+{"state": "playing", "said": "I just want the click on next, none of the others", "want": {"do": "edit", "op": "only", "step": 4}}
+{"state": "playing", "said": "keep the typing and lose the rest", "want": {"do": "edit", "op": "only", "step": 2}}
+{"state": "playing", "said": "make it begin where the text gets typed", "want": {"do": "edit", "op": "from", "step": 2}}
+{"state": "playing", "said": "new entry shouldn't be the start, the typing should", "want": {"do": "edit", "op": "from", "step": 2}}
+{"state": "playing", "said": "the ones before next can go, begin there", "want": {"do": "edit", "op": "from", "step": 4}}
+{"state": "playing", "said": "finish each round at the tab", "want": {"do": "edit", "op": "until", "step": 3}}
+{"state": "playing", "said": "the first three will do", "want": {"do": "edit", "op": "until", "step": 3}}
+{"state": "playing", "said": "no further than the tab key", "want": {"do": "edit", "op": "until", "step": 3}}
+{"state": "playing", "said": "next should be the last thing in a round", "want": {"do": "edit", "op": "until", "step": 4}}
+{"state": "playing", "said": "give done a bit more time", "want": {"do": "edit", "op": "longer", "step": 5}}
+{"state": "playing", "said": "you hit done too early", "want": {"do": "edit", "op": "longer", "step": 5}}
+{"state": "playing", "said": "the tab comes too soon, hold back there", "want": {"do": "edit", "op": "longer", "step": 3}}
+{"state": "playing", "said": "be more patient before the tab", "want": {"do": "edit", "op": "longer", "step": 3}}
+{"state": "playing", "said": "three more seconds before next", "want": {"do": "edit", "op": "longer", "step": 4, "seconds": 3}}
+{"state": "playing", "said": "once new entry is clicked let the page finish loading", "want": {"do": "edit", "op": "wait", "step": 1}}
+{"state": "playing", "said": "after new entry don't go on before it has loaded", "want": {"do": "edit", "op": "wait", "step": 1}}
+{"state": "playing", "said": "no need to dawdle before next", "want": {"do": "edit", "op": "shorter", "step": 4}}
+{"state": "playing", "said": "the gap ahead of next was only me yawning", "want": {"do": "edit", "op": "shorter", "step": 4}}
+{"state": "playing", "said": "you're slow at step four", "want": {"do": "edit", "op": "shorter", "step": 4}}
+{"state": "playing", "said": "I was hesitating at the milk, you can be quick there", "want": {"do": "edit", "op": "shorter", "step": 2}}
+{"state": "playing", "said": "let me show the next part again", "want": {"do": "edit", "op": "redo", "step": 4}}
+{"state": "playing", "said": "I'll do the next click over, watch", "want": {"do": "edit", "op": "redo", "step": 4}}
+{"state": "playing", "said": "that click on next was wrong, here is how", "want": {"do": "edit", "op": "redo", "step": 4}}
+{"state": "playing", "said": "I want to record the final step anew", "want": {"do": "edit", "op": "redo", "step": 5}}
+{"state": "playing", "said": "use what I do now in place of the last step", "want": {"do": "edit", "op": "redo", "step": 5}}
+{"state": "playing", "said": "it has to move to the following line each time", "want": {"do": "edit", "op": "rows"}}
+{"state": "playing", "said": "don't stay on one row, go down", "want": {"do": "edit", "op": "rows"}}
+{"state": "playing", "said": "a new entry every round, not that one again", "want": {"do": "edit", "op": "rows"}}
+{"state": "playing", "said": "stick to this row", "want": {"do": "edit", "op": "same"}}
+{"state": "playing", "said": "never move on to the next line", "want": {"do": "edit", "op": "same"}}
+{"state": "playing", "said": "it was better the way it was", "want": {"do": "undo"}}
+{"state": "playing", "said": "return the part you removed", "want": {"do": "undo"}}
+{"state": "playing", "said": "revert my last correction", "want": {"do": "undo"}}
+{"state": "playing", "said": "I liked it before I changed it", "want": {"do": "undo"}}
+{"state": "playing", "said": "that change was wrong, take it back", "want": {"do": "undo"}}
+{"state": "playing", "said": "no no no no", "want": {"do": "stop"}}
+{"state": "playing", "said": "leave it, we're done", "want": {"do": "stop"}}
+{"state": "playing", "said": "what on earth are you doing, no", "want": {"do": "stop"}}
+{"state": "playing", "said": "get off the mouse", "want": {"do": "stop"}}
+{"state": "playing", "said": "that'll be all", "want": {"do": "stop"}}
+{"state": "playing", "said": "kill it", "want": {"do": "stop"}}
+{"state": "playing", "said": "right, finish now, not after the round", "want": {"do": "stop"}}
+{"state": "playing", "said": "call it a day", "want": {"do": "stop"}}
+{"state": "playing", "said": "okay you can stop there", "want": {"do": "stop"}}
+{"state": "paused", "said": "we're done, thanks", "want": {"do": "stop"}}
+{"state": "paused", "said": "leave it at that for today", "want": {"do": "stop"}}
+{"state": "paused", "said": "forget it, I'll do the rest", "want": {"do": "stop"}}
+{"state": "paused", "said": "no, that's the end", "want": {"do": "stop"}}
+{"state": "paused", "said": "give up on it", "want": {"do": "stop"}}
+{"state": "playing", "said": "hang on, someone's at the door", "want": {"do": "pause"}}
+{"state": "playing", "said": "whoa", "want": {"do": "pause"}}
+{"state": "playing", "said": "woah hold it", "want": {"do": "pause"}}
+{"state": "playing", "said": "wait, my phone's ringing", "want": {"do": "pause"}}
+{"state": "playing", "said": "just a tick", "want": {"do": "pause"}}
+{"state": "playing", "said": "give me the mouse for a second", "want": {"do": "pause"}}
+{"state": "playing", "said": "wind up after this one", "want": {"do": "last_round"}}
+{"state": "playing", "said": "make this the final lap", "want": {"do": "last_round"}}
+{"state": "playing", "said": "finish this one properly and then stop", "want": {"do": "last_round"}}
+{"state": "playing", "said": "will you end on your own", "want": {"do": "status", "aspect": "general"}}
+{"state": "playing", "said": "do you stop when it's through", "want": {"do": "status", "aspect": "general"}}
+{"state": "playing", "said": "how much longer will it be", "want": {"do": "status", "aspect": "left"}}
+{"state": "playing", "said": "where are you at", "want": {"do": "status", "aspect": "step"}}
+{"state": "playing", "said": "what happens if I close the lid", "want": {"do": "none"}}
+{"state": "playing", "said": "does the battery last", "want": {"do": "none"}}
+{"state": "playing", "said": "stop the music", "want": {"do": "none"}}
+{"state": "playing", "said": "pause the video", "want": {"do": "none"}}
+{"state": "playing", "said": "save this email", "want": {"do": "none"}}
+{"state": "playing", "said": "how long is the film", "want": {"do": "none"}}
+{"state": "playing", "said": "stop the timer in ten minutes", "want": {"do": "none"}}
+{"state": "playing", "said": "don't stop, that's great", "want": {"do": "none"}}
+{"state": "playing", "said": "nice, you're good at this", "want": {"do": "none"}}
+{"state": "playing", "said": "remind me what the steps are", "want": {"do": "show"}}
+{"state": "playing", "said": "tell me all the steps", "want": {"do": "show"}}
+{"state": "playing", "said": "not the tab this time", "want": {"do": "skip"}}
+{"state": "playing", "said": "leave out the tab just for now", "want": {"do": "skip"}}
+{"state": "playing", "said": "jump over this one", "want": {"do": "skip"}}
+{"state": "playing", "said": "scrap this round and start it over", "want": {"do": "again"}}
+{"state": "playing", "said": "you got muddled, from the top", "want": {"do": "again"}}
+{"state": "playing", "said": "the page can't keep up with you", "want": {"do": "change", "pace": "down"}}
+{"state": "playing", "said": "you're racing, ease up", "want": {"do": "change", "pace": "down"}}
+{"state": "playing", "said": "put some speed into it", "want": {"do": "change", "pace": "up"}}
+{"state": "playing", "said": "forget how many, just keep on till I speak up", "want": {"do": "change", "until": "user"}}
+{"state": "playing", "said": "make it thirty", "want": {"do": "change", "times": 30}}
+{"state": "playing", "said": "give it four more minutes", "want": {"do": "change", "seconds": 240, "extra": true}}
+{"state": "paused", "said": "it has shifted, look around", "want": {"do": "retry"}}
+{"state": "paused", "said": "it's there now, see if you find it", "want": {"do": "retry"}}
+{"state": "paused", "said": "I put the button back, try", "want": {"do": "retry"}}
+{"state": "paused", "said": "have another look, it's near the top", "want": {"do": "retry"}}
+{"state": "paused", "said": "that window is shut now, once more", "want": {"do": "retry"}}
+{"state": "paused", "said": "go again at that step, it loaded", "want": {"do": "retry"}}
+{"state": "paused", "said": "see, it's under the picture", "want": {"do": "retry"}}
+{"state": "paused", "said": "check once more", "want": {"do": "retry"}}
+{"state": "paused", "said": "I'm back", "want": {"do": "resume"}}
+{"state": "paused", "said": "fixed, you can go on", "want": {"do": "resume"}}
+{"state": "paused", "said": "all good now", "want": {"do": "resume"}}
+{"state": "paused", "said": "the internet works again, proceed", "want": {"do": "resume"}}
+{"state": "paused", "said": "as soon as you like", "want": {"do": "resume"}}
+{"state": "paused", "said": "I logged in, continue", "want": {"do": "resume"}}
+{"state": "paused", "said": "we don't need this one now, go to the next", "want": {"do": "skip"}}
+{"state": "paused", "said": "doesn't matter, move on", "want": {"do": "skip"}}
+{"state": "paused", "said": "omit it this once and keep it for later rounds", "want": {"do": "skip"}}
+{"state": "paused", "said": "no need for the tab here, off you go", "want": {"do": "skip"}}
+{"state": "paused", "said": "forget about it and do what comes after", "want": {"do": "skip"}}
+{"state": "paused", "said": "it hadn't come up yet, wait longer here in future", "want": {"do": "edit", "op": "longer", "step": 3}}
+{"state": "paused", "said": "watch, this is how that step goes", "want": {"do": "edit", "op": "redo", "step": 3}}
+{"state": "paused", "said": "let me show you this step properly", "want": {"do": "edit", "op": "redo", "step": 3}}
+{"state": "paused", "said": "that step isn't needed any more, ever", "want": {"do": "edit", "op": "remove", "step": 3}}
+{"state": "paused", "said": "wipe this task from your memory", "want": {"do": "drop"}}
+{"state": "paused", "said": "what's for dinner", "want": {"do": "none"}}
+{"state": "paused", "said": "open the calendar", "want": {"do": "none"}}
+{"state": "paused", "said": "ring my mum", "want": {"do": "none"}}
+{"state": "paused", "said": "how warm is it", "want": {"do": "none"}}
+{"state": "paused", "said": "what's holding you up", "want": {"do": "status", "aspect": "why"}}
+{"state": "paused", "said": "why did it stop there", "want": {"do": "status", "aspect": "why"}}
+{"state": "playing", "said": "after the round you're on, that's it", "want": {"do": "last_round"}}
+{"state": "playing", "said": "this can be the last one", "want": {"do": "last_round"}}
+{"state": "playing", "said": "do the current one to its end and leave it there", "want": {"do": "last_round"}}
+{"state": "playing", "said": "no new round after this", "want": {"do": "last_round"}}
+{"state": "playing", "said": "go one and a half times as fast", "want": {"do": "change", "speed": 1.5}}
+{"state": "playing", "said": "when you read invoice paid you may stop", "want": {"do": "change", "until": "appears", "what": "invoice paid"}}
+{"state": "playing", "said": "drop the limit, I'll tell you myself when it's enough", "want": {"do": "change", "until": "user"}}
+{"state": "playing", "said": "let it go on until the download is through", "want": {"do": "change", "until": "complete"}}
+{"state": "playing", "said": "what will you click after this", "want": {"do": "status", "aspect": "step"}}
+{"state": "playing", "said": "when will you be through", "want": {"do": "status", "aspect": "left"}}
+{"state": "playing", "said": "how many rounds are behind you", "want": {"do": "status", "aspect": "count"}}
+{"state": "playing", "said": "next can be left out in this round", "want": {"do": "skip", "step": 4}}
+{"state": "playing", "said": "how many calories have I burned", "want": {"do": "none"}}
+{"state": "playing", "said": "what's my heart rate", "want": {"do": "none"}}
+{"state": "shown", "said": "Do this for 10 minutes.", "want": {"do": "go", "seconds": 600}}
+{"state": "shown", "said": "Do this for 10minutes.", "want": {"do": "go", "seconds": 600}}
+{"state": "shown", "said": "Do this for 10mins.", "want": {"do": "go", "seconds": 600}}
+{"state": "shown", "said": "Do this for ten minutes straight.", "want": {"do": "go", "seconds": 600}}
+{"state": "shown", "said": "Do this for half an hour.", "want": {"do": "go", "seconds": 1800}}
+{"state": "shown", "said": "Do this for a minute and a half.", "want": {"do": "go", "seconds": 90}}
+{"state": "shown", "said": "Do this for one and a half minutes.", "want": {"do": "go", "seconds": 90}}
+{"state": "shown", "said": "Do this for 90 seconds.", "want": {"do": "go", "seconds": 90}}
+{"state": "shown", "said": "Do this for 1 minute 30 seconds.", "want": {"do": "go", "seconds": 90}}
+{"state": "shown", "said": "Do this for ten minutes without pausing.", "want": {"do": "go", "seconds": 600}}
+{"state": "playing", "said": "Five more minutes.", "want": {"do": "change", "seconds": 300, "extra": true}}
+{"state": "playing", "said": "Another twenty repetitions.", "want": {"do": "change", "times": 20, "extra": true}}
+{"state": "playing", "said": "Twice as fast.", "want": {"do": "change", "speed": 2}}
+{"state": "playing", "said": "Half the current speed.", "want": {"do": "change", "speed": 0.5}}
+{"state": "shown", "said": "Three times with no gap.", "want": {"do": "go", "times": 3}}
+{"state": "shown", "said": "Now do this till I tell you to stop.", "want": {"do": "go", "until": "user"}}
+{"state": "shown", "said": "Keep going until you hear me say stop.", "want": {"do": "go", "until": "user"}}
+{"state": "shown", "said": "Repeat it until I say stop.", "want": {"do": "go", "until": "user"}}
+{"state": "shown", "said": "Do it until I ask you to finish.", "want": {"do": "go", "until": "user"}}
+{"state": "shown", "said": "Keep doing this unless I interrupt.", "want": {"do": "go", "until": "user"}}
+{"state": "shown", "said": "Do that, and don't stop until I tell you.", "want": {"do": "go", "until": "user"}}
+{"state": "shown", "said": "Repeat until the Stop button appears.", "want": {"do": "go", "until": "appears", "what": "stop"}}
+{"state": "shown", "said": "Repeat until the word stop appears on screen.", "want": {"do": "go", "until": "appears", "what": "stop"}}
+{"state": "shown", "said": "Do this and stop after ten minutes.", "want": {"do": "go"}}
+{"state": "shown", "said": "Do this and stop after fifty repetitions.", "want": {"do": "go"}}
+{"state": "shown", "said": "Repeat this and stop when the progress bar reaches 100 percent.", "want": {"do": "go", "until": "complete"}}
+{"state": "shown", "said": "Do this until Loading disappears.", "want": {"do": "go", "until": "disappears", "what": "loading"}}
+{"state": "shown", "said": "Do this until every row is processed.", "want": {"do": "go", "until": "content"}}
+{"state": "shown", "said": "Keep doing this and stop when you reach the end of the document.", "want": {"do": "go", "until": "content"}}
+{"state": "shown", "said": "Do that until the page finishes loading.", "want": {"do": "go", "until": "app"}}
+{"state": "shown", "said": "Repeat it but stop if an error appears.", "want": {"do": "go", "until": "appears", "what": "error"}}
+{"state": "shown", "said": "Repeat this until it feels right.", "want": {"do": "go", "until": "unclear"}}
+{"state": "shown", "said": "Do it until Calculator closes.", "want": {"do": "go", "until": "app", "what": "calculator"}}
+{"state": "", "said": "Type the words until I tell you to stop.", "want": {"do": "none"}}
+{"state": "playing", "said": "Keep going until you hear me say stop.", "want": {"do": "change", "until": "user"}}
+{"state": "shown", "said": "Give it another whirl.", "want": {"do": "go"}}
+{"state": "shown", "said": "Try that again.", "want": {"do": "go"}}
+{"state": "playing", "said": "Keep at it.", "want": {"do": "change"}}
+{"state": "shown", "said": "Run through that a few more times.", "want": {"do": "go", "times": 3}}
+{"state": "playing", "said": "Just carry on.", "want": {"do": "resume"}}
+{"state": "shown", "said": "Same thing, twice as fast.", "want": {"do": "go", "speed": 2}}
+{"state": "shown", "said": "Keep that going while I get something.", "want": {"do": "go", "until": "user"}}
+{"state": "playing", "said": "Keep that going while I get something.", "want": {"do": "change"}}
+{"state": "playing", "said": "Do it for another minute.", "want": {"do": "change", "seconds": 60, "extra": true}}
+{"state": "playing", "said": "Finish this round and then stop.", "want": {"do": "last_round"}}
+{"state": "playing", "said": "Don't start the next one.", "want": {"do": "last_round"}}
+{"state": "shown", "said": "Start from the second step.", "want": {"do": "go", "op": "from", "step": 2}}
+{"state": "shown", "said": "Do everything except the last click.", "want": {"do": "go", "op": "remove", "step": 5}}
+{"state": "playing", "said": "Skip that step.", "want": {"do": "skip"}}
+{"state": "shown", "said": "Repeat this 20 times.", "want": {"do": "go", "times": 20}}
+{"state": "", "said": "Watch what I do and repeat it for 10 minutes straight.", "want": {"do": "watch", "seconds": 600}}
+{"state": "watching", "said": "That's it. Start.", "want": {"do": "go"}}
+{"state": "playing", "said": "Wait a little longer there.", "want": {"do": "edit", "op": "longer"}}
+{"state": "shown", "said": "Use the next row each time.", "want": {"do": "edit", "op": "rows"}}
+{"state": "shown", "said": "Save this as morning setup.", "want": {"do": "save", "name": "morning setup"}}
+{"state": "", "said": "Run the photo export routine.", "want": {"do": "run", "name": "photo export"}}
+{"state": "shown", "said": "Open Safari again.", "want": {"do": "none"}}
+{"state": "shown", "said": "Actually, undo that change.", "want": {"do": "undo"}}
+{"state": "shown", "said": "Only do the first two steps.", "want": {"do": "go", "op": "until", "step": 2}}
+{"state": "shown", "said": "No, click the other button instead of Next.", "want": {"do": "edit", "op": "redo", "step": 4}}
+{"state": "playing", "said": "How much time is left?", "want": {"do": "status", "aspect": "left"}}
+{"state": "playing", "said": "How much longer?", "want": {"do": "status", "aspect": "left"}}
+{"state": "playing", "said": "How many times have you done it?", "want": {"do": "status", "aspect": "count"}}
+{"state": "playing", "said": "How many have you done?", "want": {"do": "status", "aspect": "count"}}
+{"state": "playing", "said": "What step are you on?", "want": {"do": "status", "aspect": "step"}}
+{"state": "playing", "said": "Why did you pause?", "want": {"do": "status", "aspect": "why"}}
+{"state": "playing", "said": "Are you waiting for something?", "want": {"do": "status", "aspect": "waiting"}}
+{"state": "playing", "said": "Did the last round finish?", "want": {"do": "status", "aspect": "last"}}
+{"state": "playing", "said": "What went wrong?", "want": {"do": "status", "aspect": "wrong"}}
+{"state": "playing", "said": "How much is left?", "want": {"do": "status", "aspect": "left"}}
+{"state": "shown", "said": "Why did that stop?", "want": {"do": "status", "aspect": "why"}}
+{"state": "shown", "said": "What's the weather tomorrow?", "want": {"do": "none"}}
+{"state": "shown", "said": "Play some music.", "want": {"do": "none"}}
+{"state": "playing", "said": "How much is that phone?", "want": {"do": "none"}}
+{"state": "playing", "said": "Why did my meeting get cancelled?", "want": {"do": "none"}}
+{"state": "", "said": "Remind me to stop at the store.", "want": {"do": "none"}}
+{"state": "shown", "said": "Add milk to my shopping list.", "want": {"do": "none"}}
+{"state": "shown", "said": "Start a timer for ten minutes.", "want": {"do": "none"}}
+{"state": "", "said": "Stop the music when I leave.", "want": {"do": "none"}}
+{"state": "playing", "said": "How many unread emails do I have?", "want": {"do": "none"}}
+{"state": "shown", "said": "do that for 10mins", "want": {"do": "go", "seconds": 600}}
+{"state": "shown", "said": "keep at it for an hour and a half", "want": {"do": "go", "seconds": 5400}}
+{"state": "shown", "said": "two and a half minutes of that please", "want": {"do": "go", "seconds": 150}}
+{"state": "shown", "said": "repeat it for one hour twenty minutes", "want": {"do": "go", "seconds": 4800}}
+{"state": "shown", "said": "run it for 90 seconds", "want": {"do": "go", "seconds": 90}}
+{"state": "shown", "said": "do this for three quarters of an hour", "want": {"do": "go", "seconds": 2700}}
+{"state": "shown", "said": "for half an hour just keep doing that", "want": {"do": "go", "seconds": 1800}}
+{"state": "shown", "said": "play it back for a minute thirty", "want": {"do": "go", "seconds": 90}}
+{"state": "shown", "said": "carry on doing it for five, no, ten minutes", "want": {"do": "go", "seconds": 600}}
+{"state": "shown", "said": "I want you to go for 2 hrs straight", "want": {"do": "go", "seconds": 7200}}
+{"state": "shown", "said": "um thirty seconds only, just to test it", "want": {"do": "go", "seconds": 30}}
+{"state": "shown", "said": "spend 1 minute and 15 seconds on it", "want": {"do": "go", "seconds": 75}}
+{"state": "shown", "said": "do it a few times", "want": {"do": "go", "times": 3}}
+{"state": "shown", "said": "do it a couple of times would you", "want": {"do": "go", "times": 2}}
+{"state": "shown", "said": "twice", "want": {"do": "go", "times": 2}}
+{"state": "shown", "said": "give me a dozen of those", "want": {"do": "go", "times": 12}}
+{"state": "shown", "said": "repeat it half a dozen times for me", "want": {"do": "go", "times": 6}}
+{"state": "shown", "said": "I need this done a hundred and fifty times", "want": {"do": "go", "times": 150}}
+{"state": "shown", "said": "do it 12, sorry I meant 20 times", "want": {"do": "go", "times": 20}}
+{"state": "shown", "said": "once more for each finger so ten times in total", "want": {"do": "go", "times": 10}}
+{"state": "shown", "said": "seven rounds please, no gap in between", "want": {"do": "go", "times": 7}}
+{"state": "shown", "said": "three times but wait five seconds between each one", "want": {"do": "go", "times": 3, "gap": 5}}
+{"state": "shown", "said": "loop it with a half minute break between rounds", "want": {"do": "go", "gap": 30}}
+{"state": "shown", "said": "do it every time with two seconds pause in the middle of rounds, total 8 rounds", "want": {"do": "go", "times": 8, "gap": 2}}
+{"state": "shown", "said": "thrice, and take one minute rest after every round", "want": {"do": "go", "times": 3, "gap": 60}}
+{"state": "shown", "said": "back to back with no waiting, fifty goes", "want": {"do": "go", "times": 50}}
+{"state": "shown", "said": "play it at half speed", "want": {"do": "go", "speed": 0.5}}
+{"state": "shown", "said": "do it twice as fast as I did", "want": {"do": "go", "speed": 2}}
+{"state": "shown", "said": "three times the speed please, for four minutes", "want": {"do": "go", "seconds": 240, "speed": 3}}
+{"state": "shown", "said": "go through it at one and a half times speed", "want": {"do": "go", "speed": 1.5}}
+{"state": "shown", "said": "same speed as mine, five times", "want": {"do": "go", "times": 5, "speed": 1}}
+{"state": "shown", "said": "quarter speed so I can see what's happening, one go", "want": {"do": "go", "times": 1, "speed": 0.25}}
+{"state": "shown", "said": "ok do nine of them, wait no, make that six", "want": {"do": "go", "times": 6}}
+{"state": "watching", "said": "and done, now do that forty times", "want": {"do": "go", "times": 40}}
+{"state": "watching", "said": "that's it, keep it up for the next 25 minutes", "want": {"do": "go", "seconds": 1500}}
+{"state": "playing", "said": "another ten rounds on top please", "want": {"do": "change", "times": 10, "extra": true}}
+{"state": "playing", "said": "add quarter of an hour to it", "want": {"do": "change", "seconds": 900, "extra": true}}
+{"state": "playing", "said": "do two more and then stop", "want": {"do": "change", "times": 2}}
+{"state": "playing", "said": "keep going for an additional 45 seconds", "want": {"do": "change", "seconds": 45, "extra": true}}
+{"state": "playing", "said": "make it thirty in total", "want": {"do": "change", "times": 30}}
+{"state": "playing", "said": "actually I want fifteen altogether counting the ones you've done", "want": {"do": "change", "times": 15}}
+{"state": "playing", "said": "let the whole thing last one hour overall, including what you've done", "want": {"do": "change", "seconds": 3600}}
+{"state": "playing", "said": "only three minutes left to do from now, then quit", "want": {"do": "change", "seconds": 180}}
+{"state": "playing", "said": "double the speed", "want": {"do": "change", "speed": 2}}
+{"state": "playing", "said": "drop to half speed", "want": {"do": "change", "speed": 0.5}}
+{"state": "playing", "said": "back to normal speed", "want": {"do": "change", "speed": 1}}
+{"state": "playing", "said": "go at 75 percent", "want": {"do": "change", "speed": 0.75}}
+{"state": "playing", "said": "run at the speed I showed you originally", "want": {"do": "change", "speed": 1}}
+{"state": "playing", "said": "speed it up to one point two five times", "want": {"do": "change", "speed": 1.25}}
+{"state": "playing", "said": "leave ten seconds between the rounds from now on", "want": {"do": "change", "gap": 10}}
+{"state": "playing", "said": "get rid of the gap between rounds", "want": {"do": "change"}}
+{"state": "playing", "said": "extend by 1 hr 10 min", "want": {"do": "change", "seconds": 4200, "extra": true}}
+{"state": "playing", "said": "give me twenty five extra ones, the client changed the order again", "want": {"do": "change", "times": 25, "extra": true}}
+{"state": "playing", "said": "tad faster now", "want": {"do": "change", "pace": "up"}}
+{"state": "playing", "said": "um could you like ease off the speed a little", "want": {"do": "change", "pace": "down"}}
+{"state": "paused", "said": "when we go again I want another eight of them", "want": {"do": "change", "times": 8, "extra": true}}
+{"state": "paused", "said": "carry on for four more minutes", "want": {"do": "resume", "seconds": 240, "extra": true}}
+{"state": "paused", "said": "resume but at double speed", "want": {"do": "resume", "speed": 2}}
+{"state": "paused", "said": "change it to seventeen total", "want": {"do": "change", "times": 17}}
+{"state": "", "said": "run inventory update for forty five minutes", "want": {"do": "run", "seconds": 2700, "name": "inventory update"}}
+{"state": "", "said": "photo export, 3 times, one after the other with no break", "want": {"do": "run", "times": 3, "name": "photo export"}}
+{"state": "", "said": "do the weekly timesheet thing twice, at half the speed", "want": {"do": "run", "times": 2, "speed": 0.5, "name": "weekly timesheet"}}
+{"state": "shown", "said": "let it run a hundred and twenty minutes, I'm off to lunch", "want": {"do": "go", "seconds": 7200}}
+{"state": "shown", "said": "ek minute, I mean do it for one minute only", "want": {"do": "go", "seconds": 60}}
+{"state": "shown", "said": "not five times, four times", "want": {"do": "go", "times": 4}}
+{"state": "shown", "said": "keep doing it till I shout", "want": {"do": "go", "until": "user"}}
+{"state": "shown", "said": "carry on until you hear from me", "want": {"do": "go", "until": "user"}}
+{"state": "shown", "said": "do this forever", "want": {"do": "go", "until": "user"}}
+{"state": "shown", "said": "just loop it, I'll let you know when it's enough", "want": {"do": "go", "until": "user"}}
+{"state": "shown", "said": "repeat until I say the word stop", "want": {"do": "go", "until": "user"}}
+{"state": "shown", "said": "go on and on unless I interrupt you", "want": {"do": "go", "until": "user"}}
+{"state": "shown", "said": "don't stop until I ask you to", "want": {"do": "go", "until": "user"}}
+{"state": "shown", "said": "run it nonstop, I will inform you when to finish", "want": {"do": "go", "until": "user"}}
+{"state": "shown", "said": "continue the same till my next instruction", "want": {"do": "go", "until": "user"}}
+{"state": "shown", "said": "keep this going indefinitely please", "want": {"do": "go", "until": "user"}}
+{"state": "shown", "said": "do it over and over til I holler", "want": {"do": "go", "until": "user"}}
+{"state": "shown", "said": "you carry on dear and I'll tell you when I've had enough", "want": {"do": "go", "until": "user"}}
+{"state": "shown", "said": "repeat endlessly", "want": {"do": "go", "until": "user"}}
+{"state": "shown", "said": "so basically keep playing it and um when I go okay enough that's when you quit", "want": {"do": "go", "until": "user"}}
+{"state": "shown", "said": "do it as long as I stay quiet", "want": {"do": "go", "until": "user"}}
+{"state": "shown", "said": "no limit on this one, I'll call time myself", "want": {"do": "go", "until": "user"}}
+{"state": "watching", "said": "that's the pattern, now keep at it until I come and stop you", "want": {"do": "go", "until": "user"}}
+{"state": "watching", "said": "right your go, and don't you finish before I say so", "want": {"do": "go", "until": "user"}}
+{"state": "", "said": "set photo export going and leave it running till I tell you to pack up", "want": {"do": "run", "until": "user", "name": "photo export"}}
+{"state": "", "said": "inventory update on repeat until further notice from me", "want": {"do": "run", "until": "user", "name": "inventory update"}}
+{"state": "playing", "said": "forget the limit, just keep going until I say", "want": {"do": "change", "until": "user"}}
+{"state": "playing", "said": "change of plan, don't end by yourself, wait for my word", "want": {"do": "change", "until": "user"}}
+{"state": "shown", "said": "repeat until a button called submit shows up", "want": {"do": "go", "until": "appears", "what": "Submit"}}
+{"state": "shown", "said": "do it till the checkout window pops up", "want": {"do": "go", "until": "appears", "what": "Checkout"}}
+{"state": "shown", "said": "carry on until you see a stop button on the screen", "want": {"do": "go", "until": "appears", "what": "Stop"}}
+{"state": "shown", "said": "keep clicking through until the finish button comes up", "want": {"do": "go", "until": "appears", "what": "Finish"}}
+{"state": "shown", "said": "play it until the loading window goes away", "want": {"do": "go", "until": "disappears", "what": "Loading"}}
+{"state": "shown", "said": "go on doing this while the retry button is still there, once it vanishes you're finished", "want": {"do": "go", "until": "disappears", "what": "Retry"}}
+{"state": "shown", "said": "repeat till the pending label is gone", "want": {"do": "go", "until": "disappears", "what": "Pending"}}
+{"state": "shown", "said": "keep on until the screen says all done", "want": {"do": "go", "until": "appears", "what": "all done"}}
+{"state": "shown", "said": "do it until the word stop appears in the text on the page", "want": {"do": "go", "until": "appears", "what": "stop"}}
+{"state": "shown", "said": "stop when it reads out of stock anywhere on the screen", "want": {"do": "go", "until": "appears", "what": "out of stock"}}
+{"state": "shown", "said": "loop this till you see the words order complete", "want": {"do": "go", "until": "appears", "what": "order complete"}}
+{"state": "shown", "said": "continue until preview opens", "want": {"do": "go", "until": "app", "what": "Preview"}}
+{"state": "shown", "said": "do that until excel closes", "want": {"do": "go", "until": "app", "what": "Excel"}}
+{"state": "shown", "said": "keep going till safari has finished loading", "want": {"do": "go", "until": "app", "what": "Safari"}}
+{"state": "shown", "said": "repeat it up until the progress bar is full", "want": {"do": "go", "until": "complete"}}
+{"state": "shown", "said": "do this till the upload hits a hundred percent", "want": {"do": "go", "until": "complete"}}
+{"state": "shown", "said": "carry on with that while it's still copying, end once the copy is through", "want": {"do": "go", "until": "complete"}}
+{"state": "shown", "said": "do every row till there's none left", "want": {"do": "go", "until": "content"}}
+{"state": "shown", "said": "keep going down the list to the very bottom", "want": {"do": "go", "until": "content"}}
+{"state": "shown", "said": "go page by page till you run out of pages", "want": {"do": "go", "until": "content"}}
+{"state": "shown", "said": "repeat this until you reach the end of the document", "want": {"do": "go", "until": "content"}}
+{"state": "", "said": "run inventory update until there are no more items", "want": {"do": "run", "until": "content", "name": "inventory update"}}
+{"state": "", "said": "photo export please, and quit once the export bar gets to the end", "want": {"do": "run", "until": "complete", "name": "photo export"}}
+{"state": "playing", "said": "don't stop until the download has completed", "want": {"do": "change", "until": "complete"}}
+{"state": "playing", "said": "actually end when an error window comes up", "want": {"do": "change", "until": "appears", "what": "Error"}}
+{"state": "playing", "said": "now make it finish when you get to the last row", "want": {"do": "change", "until": "content"}}
+{"state": "playing", "said": "keep on until zoom quits", "want": {"do": "change", "until": "app", "what": "Zoom"}}
+{"state": "shown", "said": "do it for eleven minutes and then stop", "want": {"do": "go", "seconds": 660}}
+{"state": "shown", "said": "stop after the ninth go", "want": {"do": "go", "times": 9}}
+{"state": "shown", "said": "do it until it looks right you know", "want": {"do": "go", "until": "unclear"}}
+{"state": "shown", "said": "repeat till the thing happens", "want": {"do": "go", "until": "unclear"}}
+{"state": "playing", "said": "oi stop it now", "want": {"do": "stop"}}
+{"state": "playing", "said": "STOP STOP that's the wrong window", "want": {"do": "stop"}}
+{"state": "playing", "said": "please finish immediately", "want": {"do": "stop"}}
+{"state": "playing", "said": "quit that this second", "want": {"do": "stop"}}
+{"state": "playing", "said": "let this round run to its end and then stop", "want": {"do": "last_round"}}
+{"state": "paused", "said": "how come you've stopped, did I say something", "want": {"do": "status", "aspect": "why"}}
+{"state": "", "said": "what does the stop button in xcode do", "want": {"do": "none"}}
+{"state": "", "said": "type the word stop in this document", "want": {"do": "none"}}
+{"state": "", "said": "click finish", "want": {"do": "none"}}
+{"state": "shown", "said": "in step two it should type finish and not milk", "want": {"do": "edit", "step": 2}}
+{"state": "playing", "said": "don't stop, you're doing great", "want": {"do": "none"}}
+{"state": "shown", "said": "what will make you stop once you get going", "want": {"do": "status"}}
+{"state": "paused", "said": "don't start up again, we are finished here", "want": {"do": "stop"}}
+{"state": "playing", "said": "not yet, don't stop yet, keep going till I tell you", "want": {"do": "change", "until": "user"}}
+{"state": "shown", "said": "do it until the save button isn't there any more", "want": {"do": "go", "until": "disappears", "what": "Save"}}
+{"state": "", "said": "right, watch what I'm about to do", "want": {"do": "watch"}}
+{"state": "", "said": "jarvis let me show you something first okay", "want": {"do": "watch"}}
+{"state": "", "said": "I want to teach you how to do this thing so pay attention", "want": {"do": "watch"}}
+{"state": "", "said": "observe me now please, I will do it one time", "want": {"do": "watch"}}
+{"state": "", "said": "um can you like learn this from me, I'm gonna click through it once", "want": {"do": "watch"}}
+{"state": "", "said": "follow along with my mouse for a sec", "want": {"do": "watch"}}
+{"state": "", "said": "see how I am doing this and then you only do it afterwards", "want": {"do": "watch"}}
+{"state": "", "said": "start recording my clicks and typing", "want": {"do": "watch"}}
+{"state": "", "said": "I'll do the first one and you pick it up from there ok, ready", "want": {"do": "watch"}}
+{"state": "", "said": "have a look at how I fill this in cos you'll be doing the rest", "want": {"do": "watch"}}
+{"state": "", "said": "new demo starting now", "want": {"do": "watch"}}
+{"state": "", "said": "kindly note down my steps as I perform them, beginning now", "want": {"do": "watch"}}
+{"state": "", "said": "eyes on me mate", "want": {"do": "watch"}}
+{"state": "", "said": "let me demonstrate", "want": {"do": "watch"}}
+{"state": "watching", "said": "okay that's it", "want": {"do": "done"}}
+{"state": "watching", "said": "and that is all I do, got it?", "want": {"do": "done"}}
+{"state": "watching", "said": "there you go, finished showing you", "want": {"do": "done"}}
+{"state": "watching", "said": "right I'm done with the demo", "want": {"do": "done"}}
+{"state": "watching", "said": "that was the last click so you can quit watching now", "want": {"do": "done"}}
+{"state": "watching", "said": "bas, that's the whole thing only", "want": {"do": "done"}}
+{"state": "watching", "said": "so yeah um that's the end of it", "want": {"do": "done"}}
+{"state": "watching", "said": "stop recording", "want": {"do": "done"}}
+{"state": "watching", "said": "okay now you do it", "want": {"do": "go"}}
+{"state": "watching", "said": "your turn", "want": {"do": "go"}}
+{"state": "watching", "said": "got that? great, off you go then", "want": {"do": "go"}}
+{"state": "watching", "said": "and that's the lot, now carry on doing the same till I tell you otherwise", "want": {"do": "go", "until": "user"}}
+{"state": "watching", "said": "finished, please do likewise twenty times", "want": {"do": "go", "times": 20}}
+{"state": "watching", "said": "there, now repeat that for me for quarter of an hour", "want": {"do": "go", "seconds": 900}}
+{"state": "watching", "said": "oh no I messed up, forget all that", "want": {"do": "drop"}}
+{"state": "watching", "said": "scrap this one I clicked the wrong thing", "want": {"do": "drop"}}
+{"state": "watching", "said": "cancel the recording don't keep it", "want": {"do": "drop"}}
+{"state": "shown", "said": "go on then, have a go", "want": {"do": "go"}}
+{"state": "shown", "said": "do it", "want": {"do": "go"}}
+{"state": "shown", "said": "now can you do the same thing what I did", "want": {"do": "go"}}
+{"state": "shown", "said": "play that back once please so I can see", "want": {"do": "go", "times": 1}}
+{"state": "shown", "said": "repeat what I just showed you", "want": {"do": "go"}}
+{"state": "shown", "said": "alright let's see you try it, just the one time", "want": {"do": "go", "times": 1}}
+{"state": "shown", "said": "and again and again until I get back and tell you to quit", "want": {"do": "go", "until": "user"}}
+{"state": "shown", "said": "take over from me now will you", "want": {"do": "go"}}
+{"state": "shown", "said": "please to continue the same process", "want": {"do": "go"}}
+{"state": "shown", "said": "run through it but leave off the last bit", "want": {"do": "go", "op": "remove", "step": -1}}
+{"state": "shown", "said": "do that whole thing again but start from where I click next", "want": {"do": "go", "op": "from", "step": 4}}
+{"state": "shown", "said": "play it only up to the tab press", "want": {"do": "go", "op": "until", "step": 3}}
+{"state": "shown", "said": "could you do it minus the milk typing", "want": {"do": "go", "op": "remove", "step": 2}}
+{"state": "shown", "said": "go ahead, except don't press done at the end", "want": {"do": "go", "op": "remove", "step": 5}}
+{"state": "shown", "said": "carry it out beginning with step two", "want": {"do": "go", "op": "from", "step": 2}}
+{"state": "shown", "said": "do it for every row, moving down one each time", "want": {"do": "go", "op": "rows"}}
+{"state": "shown", "said": "repeat this but take the next item in the list on each go", "want": {"do": "go", "op": "rows"}}
+{"state": "shown", "said": "keep that for later", "want": {"do": "save"}}
+{"state": "shown", "said": "remember this as morning billing", "want": {"do": "save", "name": "morning billing"}}
+{"state": "shown", "said": "save it and call it um call it stock check", "want": {"do": "save", "name": "stock check"}}
+{"state": "shown", "said": "I'd like you to store what I showed you under the name invoice entry", "want": {"do": "save", "name": "invoice entry"}}
+{"state": "shown", "said": "don't lose this one I'll need it next week as well", "want": {"do": "save"}}
+{"state": "shown", "said": "give it the name tea order and hang on to it", "want": {"do": "save", "name": "tea order"}}
+{"state": "shown", "said": "what did you actually pick up from that", "want": {"do": "show"}}
+{"state": "shown", "said": "tell me the steps you've got", "want": {"do": "show"}}
+{"state": "shown", "said": "read back what I showed you please", "want": {"do": "show"}}
+{"state": "shown", "said": "so just to check, what are you going to do when I say go", "want": {"do": "show"}}
+{"state": "shown", "said": "that third bit needs a longer wait, the page is slow", "want": {"do": "edit", "op": "longer", "step": 3}}
+{"state": "shown", "said": "let me redo the fourth step I did it wrong", "want": {"do": "edit", "op": "redo", "step": 4}}
+{"state": "shown", "said": "take out the tab press, it isn't needed", "want": {"do": "edit", "op": "remove", "step": 3}}
+{"state": "shown", "said": "give it more time after clicking new entry", "want": {"do": "edit", "op": "longer", "step": 1}}
+{"state": "shown", "said": "there's too much waiting around on step four, trim it", "want": {"do": "edit", "op": "shorter", "step": 4}}
+{"state": "shown", "said": "I'd rather show you the typing part afresh", "want": {"do": "edit", "op": "redo", "step": 2}}
+{"state": "shown", "said": "no no put it back how it was", "want": {"do": "undo"}}
+{"state": "shown", "said": "undo that last change you made to the steps", "want": {"do": "undo"}}
+{"state": "shown", "said": "actually forget what I showed you", "want": {"do": "drop"}}
+{"state": "shown", "said": "bin it, I'll show you another time", "want": {"do": "drop"}}
+{"state": "shown", "said": "you can throw that demonstration away, it's no use to me now", "want": {"do": "drop"}}
+{"state": "", "said": "run the photo export one", "want": {"do": "run", "name": "photo export"}}
+{"state": "", "said": "do my inventory update please", "want": {"do": "run", "name": "inventory update"}}
+{"state": "", "said": "could you kick off weekly timesheet for me love", "want": {"do": "run", "name": "weekly timesheet"}}
+{"state": "", "said": "it's friday so um the timesheet routine, the weekly timesheet, get it going", "want": {"do": "run", "name": "weekly timesheet"}}
+{"state": "", "said": "start inventory update and do it four times over", "want": {"do": "run", "times": 4, "name": "inventory update"}}
+{"state": "", "said": "play photo export at double speed", "want": {"do": "run", "speed": 2, "name": "photo export"}}
+{"state": "", "said": "which routines have I taught you so far", "want": {"do": "list"}}
+{"state": "", "said": "what all things do you know how to do from me showing you", "want": {"do": "list"}}
+{"state": "", "said": "list my saved routines", "want": {"do": "list"}}
+{"state": "", "said": "remind me what's in the photo export routine", "want": {"do": "show", "name": "photo export"}}
+{"state": "", "said": "how does the inventory update go again, like what are the steps in it", "want": {"do": "show", "name": "inventory update"}}
+{"state": "", "said": "get rid of the weekly timesheet routine I don't do those any more", "want": {"do": "delete", "name": "weekly timesheet"}}
+{"state": "", "said": "delete photo export", "want": {"do": "delete", "name": "photo export"}}
+{"state": "", "said": "the inventory update routine can go in the bin", "want": {"do": "delete", "name": "inventory update"}}
+{"state": "", "said": "in the weekly timesheet routine drop the final step", "want": {"do": "edit", "name": "weekly timesheet", "op": "remove", "step": -1}}
+{"state": "", "said": "make step two of photo export wait a bit longer", "want": {"do": "edit", "name": "photo export", "op": "longer", "step": 2}}
+{"state": "playing", "said": "hold on a sec", "want": {"do": "pause"}}
+{"state": "playing", "said": "pause it there please the phone's ringing", "want": {"do": "pause"}}
+{"state": "playing", "said": "wait wait wait let me check something and then you can carry on", "want": {"do": "pause"}}
+{"state": "playing", "said": "just hang fire a minute would you", "want": {"do": "pause"}}
+{"state": "playing", "said": "slow down a touch, I can't follow you", "want": {"do": "change", "pace": "down"}}
+{"state": "playing", "said": "bit quicker please", "want": {"do": "change", "pace": "up"}}
+{"state": "playing", "said": "you're going like a snail, hurry up", "want": {"do": "change", "pace": "up"}}
+{"state": "playing", "said": "this is too fast yaar go little slow", "want": {"do": "change", "pace": "down"}}
+{"state": "playing", "said": "skip this one", "want": {"do": "skip"}}
+{"state": "playing", "said": "leave out the step you're on, just for this go", "want": {"do": "skip"}}
+{"state": "playing", "said": "start over from the top", "want": {"do": "again"}}
+{"state": "playing", "said": "nah go back to the beginning and do this round from scratch", "want": {"do": "again"}}
+{"state": "playing", "said": "finish the one you're doing and then call it a day", "want": {"do": "last_round"}}
+{"state": "playing", "said": "no more after this one", "want": {"do": "last_round"}}
+{"state": "playing", "said": "enough", "want": {"do": "stop"}}
+{"state": "playing", "said": "okay that'll do, leave it now", "want": {"do": "stop"}}
+{"state": "playing", "said": "abort abort", "want": {"do": "stop"}}
+{"state": "playing", "said": "from now on don't bother with the tab step", "want": {"do": "edit", "op": "remove", "step": 3}}
+{"state": "paused", "said": "right where were we, keep going", "want": {"do": "resume"}}
+{"state": "paused", "said": "sorry about that, you can continue now", "want": {"do": "resume"}}
+{"state": "paused", "said": "chalo, go ahead from where you left", "want": {"do": "resume"}}
+{"state": "paused", "said": "actually just end it, don't bother with the rest", "want": {"do": "stop"}}
+{"state": "paused", "said": "we're not doing any more of these, pack it in", "want": {"do": "stop"}}
+{"state": "paused", "said": "begin again from step one instead of picking up here", "want": {"do": "again"}}
+{"state": "paused", "said": "when you start back up go a bit gentler", "want": {"do": "change", "pace": "down"}}
+{"state": "playing", "said": "what number are we on now", "want": {"do": "status", "aspect": "count"}}
+{"state": "playing", "said": "how much longer is this going to take", "want": {"do": "status", "aspect": "left"}}
+{"state": "playing", "said": "are we nearly there", "want": {"do": "status", "aspect": "left"}}
+{"state": "playing", "said": "how many to go", "want": {"do": "status", "aspect": "left"}}
+{"state": "playing", "said": "kitna baki hai, how much is remaining", "want": {"do": "status", "aspect": "left"}}
+{"state": "playing", "said": "which step are you at", "want": {"do": "status", "aspect": "step"}}
+{"state": "playing", "said": "what are you doing right this moment", "want": {"do": "status", "aspect": "step"}}
+{"state": "playing", "said": "how's it going over there", "want": {"do": "status", "aspect": "general"}}
+{"state": "playing", "said": "everything alright with that", "want": {"do": "status", "aspect": "general"}}
+{"state": "playing", "said": "did the last one go through ok", "want": {"do": "status", "aspect": "last"}}
+{"state": "playing", "said": "was that round successful or not", "want": {"do": "status", "aspect": "last"}}
+{"state": "playing", "said": "why's it sitting there doing nothing, what are you waiting on", "want": {"do": "status", "aspect": "waiting"}}
+{"state": "playing", "said": "what's the hold up, is it waiting for some page", "want": {"do": "status", "aspect": "waiting"}}
+{"state": "playing", "said": "has anything gone wrong so far", "want": {"do": "status", "aspect": "wrong"}}
+{"state": "playing", "said": "any errors till now", "want": {"do": "status", "aspect": "wrong"}}
+{"state": "playing", "said": "tell me the count so far please", "want": {"do": "status", "aspect": "count"}}
+{"state": "playing", "said": "are you past the milk bit yet in this go", "want": {"do": "status", "aspect": "step"}}
+{"state": "playing", "said": "give me a quick progress report", "want": {"do": "status", "aspect": "general"}}
+{"state": "playing", "said": "when will you be through with all these", "want": {"do": "status", "aspect": "left"}}
+{"state": "playing", "said": "um so like have you done ten yet or what", "want": {"do": "status", "aspect": "count"}}
+{"state": "playing", "said": "is it working", "want": {"do": "status", "aspect": "general"}}
+{"state": "playing", "said": "have you got as far as clicking next", "want": {"do": "status", "aspect": "step"}}
+{"state": "playing", "said": "roughly how many minutes till you wrap up", "want": {"do": "status", "aspect": "left"}}
+{"state": "playing", "said": "did it save properly that time round", "want": {"do": "status", "aspect": "last"}}
+{"state": "playing", "said": "you've gone quiet, still at it are you", "want": {"do": "status", "aspect": "general"}}
+{"state": "playing", "said": "what is it that you need to see before moving on", "want": {"do": "status", "aspect": "waiting"}}
+{"state": "playing", "said": "how many rounds have we got through since I left the room", "want": {"do": "status", "aspect": "count"}}
+{"state": "paused", "said": "why have you paused", "want": {"do": "status", "aspect": "why"}}
+{"state": "paused", "said": "what made you halt there", "want": {"do": "status", "aspect": "why"}}
+{"state": "paused", "said": "which bit did we get up to before the break", "want": {"do": "status", "aspect": "step"}}
+{"state": "paused", "said": "how many did you manage before I paused you", "want": {"do": "status", "aspect": "count"}}
+{"state": "paused", "said": "what have we still got left to do", "want": {"do": "status", "aspect": "left"}}
+{"state": "paused", "said": "did something break", "want": {"do": "status", "aspect": "wrong"}}
+{"state": "paused", "said": "are you waiting for me or for the computer", "want": {"do": "status", "aspect": "waiting"}}
+{"state": "paused", "said": "where are we with this", "want": {"do": "status", "aspect": "general"}}
+{"state": "paused", "said": "did that final one work before you froze", "want": {"do": "status", "aspect": "last"}}
+{"state": "shown", "said": "how many did you get done in the end", "want": {"do": "status", "aspect": "count"}}
+{"state": "shown", "said": "did it all work", "want": {"do": "status", "aspect": "general"}}
+{"state": "shown", "said": "why did it end so early", "want": {"do": "status", "aspect": "why"}}
+{"state": "shown", "said": "what went wrong there", "want": {"do": "status", "aspect": "wrong"}}
+{"state": "shown", "said": "so the last go, did that one actually finish properly", "want": {"do": "status", "aspect": "last"}}
+{"state": "shown", "said": "I came back and it was not running, what is the reason", "want": {"do": "status", "aspect": "why"}}
+{"state": "shown", "said": "were there any that failed", "want": {"do": "status", "aspect": "wrong"}}
+{"state": "playing", "said": "how long's left on my pasta timer", "want": {"do": "none"}}
+{"state": "playing", "said": "how many steps have I walked today", "want": {"do": "none"}}
+{"state": "playing", "said": "why did the music stop", "want": {"do": "none"}}
+{"state": "playing", "said": "is my download from the app store finished", "want": {"do": "none"}}
+{"state": "paused", "said": "what's left on my to do list for tomorrow", "want": {"do": "none"}}
+{"state": "paused", "said": "how many emails came in this morning", "want": {"do": "none"}}
+{"state": "shown", "said": "did the last train to brighton go already", "want": {"do": "none"}}
+{"state": "shown", "said": "what's wrong with the wifi in here", "want": {"do": "none"}}
+{"state": "playing", "said": "where are we meeting priya tonight", "want": {"do": "none"}}
+{"state": "playing", "said": "how many rounds are there in a boxing match", "want": {"do": "none"}}
+{"state": "", "said": "what should I watch tonight", "want": {"do": "none"}}
+{"state": "", "said": "set a stop watch", "want": {"do": "none"}}
+{"state": "", "said": "record a voice memo", "want": {"do": "none"}}
+{"state": "", "said": "I want to learn spanish, where do I begin", "want": {"do": "none"}}
+{"state": "", "said": "copy this paragraph to the clipboard", "want": {"do": "none"}}
+{"state": "", "said": "save this document as a pdf", "want": {"do": "none"}}
+{"state": "", "said": "show me the weather for the weekend", "want": {"do": "none"}}
+{"state": "", "said": "what's a good morning routine for someone with a bad back", "want": {"do": "none"}}
+{"state": "", "said": "give me the steps to reset an iphone", "want": {"do": "none"}}
+{"state": "", "said": "play some jazz", "want": {"do": "none"}}
+{"state": "", "said": "say that again", "want": {"do": "none"}}
+{"state": "", "said": "repeat the last thing you said please I missed it", "want": {"do": "none"}}
+{"state": "", "said": "is there a bus stop near the office", "want": {"do": "none"}}
+{"state": "", "said": "stop the music", "want": {"do": "none"}}
+{"state": "", "said": "how do I screen record on a mac", "want": {"do": "none"}}
+{"state": "", "said": "open my photos", "want": {"do": "none"}}
+{"state": "", "said": "who holds the world record for the hundred metres", "want": {"do": "none"}}
+{"state": "", "said": "remind me to submit the timesheet on friday", "want": {"do": "none"}}
+{"state": "", "said": "update all my apps", "want": {"do": "none"}}
+{"state": "", "said": "turn the volume down a bit", "want": {"do": "none"}}
+{"state": "", "said": "what does the word inventory mean", "want": {"do": "none"}}
+{"state": "", "said": "call mum back", "want": {"do": "none"}}
+{"state": "", "said": "put on repeat that song by adele", "want": {"do": "none"}}
+{"state": "", "said": "teach me one interesting fact about octopuses", "want": {"do": "none"}}
+{"state": "", "said": "how much did my apple watch cost do you remember", "want": {"do": "none"}}
+{"state": "", "said": "copy that email address into notes", "want": {"do": "none"}}
+{"state": "shown", "said": "what time does the show start on saturday", "want": {"do": "none"}}
+{"state": "shown", "said": "undo the last thing I typed in word", "want": {"do": "none"}}
+{"state": "shown", "said": "how many times has india won the world cup", "want": {"do": "none"}}
+{"state": "shown", "said": "read me the last message from rahul", "want": {"do": "none"}}
+{"state": "shown", "said": "is milk bad for cats", "want": {"do": "none"}}
+{"state": "shown", "said": "skip to the next song", "want": {"do": "none"}}
+{"state": "shown", "said": "delete the screenshot on my desktop", "want": {"do": "none"}}
+{"state": "shown", "said": "text dad saying I'll be there in ten minutes", "want": {"do": "none"}}
+{"state": "shown", "said": "go to the bbc website", "want": {"do": "none"}}
+{"state": "shown", "said": "can you pause youtube", "want": {"do": "none"}}
+{"state": "shown", "said": "what is half of three hundred and forty", "want": {"do": "none"}}
+{"state": "watching", "said": "by the way what's the date today", "want": {"do": "none"}}
+{"state": "watching", "said": "remind me at five to feed the dog", "want": {"do": "none"}}
+{"state": "watching", "said": "is it going to rain later", "want": {"do": "none"}}
+{"state": "playing", "said": "what does etcetera stand for, my son is asking", "want": {"do": "none"}}
+{"state": "playing", "said": "set a timer for eight minutes for the eggs", "want": {"do": "none"}}
+{"state": "playing", "said": "find me a chicken curry recipe with easy steps", "want": {"do": "none"}}
+{"state": "playing", "said": "who won the match last night", "want": {"do": "none"}}
+{"state": "playing", "said": "make the text on this screen brighter, I mean raise the brightness", "want": {"do": "none"}}
+{"state": "playing", "said": "mute the sound on my mac", "want": {"do": "none"}}
+{"state": "playing", "said": "has amma replied to my message yet", "want": {"do": "none"}}
+{"state": "paused", "said": "what's on my calendar this afternoon", "want": {"do": "none"}}
+{"state": "paused", "said": "translate good night into french", "want": {"do": "none"}}
+{"state": "paused", "said": "start a new note called holiday ideas", "want": {"do": "none"}}
+{"state": "paused", "said": "how fast can a cheetah run", "want": {"do": "none"}}
+{"state": "paused", "said": "book club is at seven, put it in the diary", "want": {"do": "none"}}
+{"state": "paused", "said": "resume my podcast", "want": {"do": "none"}}
+{"state": "shown", "said": "go for 10mins", "want": {"do": "go", "seconds": 600}}
+{"state": "shown", "said": "do that four no sorry five times", "want": {"do": "go", "times": 5}}
+{"state": "shown", "said": "forty five minutes should cover it, off you go", "want": {"do": "go", "seconds": 2700}}
+{"state": "shown", "said": "an hour and a half of that please", "want": {"do": "go", "seconds": 5400}}
+{"state": "shown", "said": "a couple of goes, nothing more", "want": {"do": "go", "times": 2}}
+{"state": "shown", "said": "do a dozen of those", "want": {"do": "go", "times": 12}}
+{"state": "shown", "said": "repeat 2 hrs uh actually make it 1 hr", "want": {"do": "go", "seconds": 3600}}
+{"state": "shown", "said": "i need thirty of these entries done", "want": {"do": "go", "times": 30}}
+{"state": "shown", "said": "run through it twice as quick as i did", "want": {"do": "go", "speed": 2}}
+{"state": "shown", "said": "do it for half an hour but at half the speed, my laptop is slow", "want": {"do": "go", "seconds": 1800, "speed": 0.5}}
+{"state": "shown", "said": "six times yaar, with ten seconds gap in between", "want": {"do": "go", "times": 6, "gap": 10}}
+{"state": "shown", "said": "back to back, no waiting between, twenty rounds", "want": {"do": "go", "times": 20}}
+{"state": "shown", "said": "keep at it for a quarter of an hour", "want": {"do": "go", "seconds": 900}}
+{"state": "playing", "said": "speed it up a touch", "want": {"do": "change", "pace": "up"}}
+{"state": "playing", "said": "whoa that's too quick for me to follow", "want": {"do": "change", "pace": "down"}}
+{"state": "playing", "said": "go at three times the speed", "want": {"do": "change", "speed": 3}}
+{"state": "playing", "said": "give it another ten minutes on top", "want": {"do": "change", "seconds": 600, "extra": true}}
+{"state": "playing", "said": "do 5 more after these", "want": {"do": "change", "times": 5, "extra": true}}
+{"state": "playing", "said": "make it fifteen in total, not ten", "want": {"do": "change", "times": 15}}
+{"state": "playing", "said": "leave a half minute break between each one", "want": {"do": "change", "gap": 30}}
+{"state": "playing", "said": "you needn't wait in between rounds", "want": {"do": "change"}}
+{"state": "playing", "said": "back to the speed i showed you", "want": {"do": "change", "speed": 1}}
+{"state": "playing", "said": "one and a half times the speed please, not double", "want": {"do": "change", "speed": 1.5}}
+{"state": "playing", "said": "only ninety more seconds then you can quit", "want": {"do": "change", "seconds": 90}}
+{"state": "", "said": "run the inventory update eight times, wait no, eighteen", "want": {"do": "run", "times": 18, "name": "inventory update"}}
+{"state": "", "said": "weekly timesheet for 20mins", "want": {"do": "run", "seconds": 1200, "name": "weekly timesheet"}}
+{"state": "paused", "said": "start going again but slower this time", "want": {"do": "resume", "pace": "down"}}
+{"state": "shown", "said": "hundred times, and leave two secs after every round", "want": {"do": "go", "times": 100, "gap": 2}}
+{"state": "shown", "said": "just a few times so i can see", "want": {"do": "go", "times": 3}}
+{"state": "shown", "said": "5 min at 2x speed", "want": {"do": "go", "seconds": 300, "speed": 2}}
+{"state": "shown", "said": "keep doing that, i'll shout when i've had enough", "want": {"do": "go", "until": "user"}}
+{"state": "shown", "said": "carry on with this till i tell you otherwise", "want": {"do": "go", "until": "user"}}
+{"state": "shown", "said": "just go on and on, no limit", "want": {"do": "go", "until": "user"}}
+{"state": "shown", "said": "don't stop unless i say so ok", "want": {"do": "go", "until": "user"}}
+{"state": "playing", "said": "forget the ten times, just keep at it until i come back and tell you", "want": {"do": "change", "until": "user"}}
+{"state": "", "said": "run photo export non stop until you hear from me", "want": {"do": "run", "until": "user", "name": "photo export"}}
+{"state": "watching", "said": "got it? now loop that, i will only tell when to stop", "want": {"do": "go", "until": "user"}}
+{"state": "playing", "said": "actually no end for now, i'll say when", "want": {"do": "change", "until": "user"}}
+{"state": "shown", "said": "do it till a red error box pops up", "want": {"do": "go", "until": "appears", "what": "error"}}
+{"state": "shown", "said": "keep adding them until you see a save button", "want": {"do": "go", "until": "appears", "what": "save"}}
+{"state": "playing", "said": "you can finish when the little green tick shows up", "want": {"do": "change", "until": "appears", "what": "green tick"}}
+{"state": "", "said": "keep the inventory update going until a popup comes asking to log in", "want": {"do": "run", "until": "appears", "name": "inventory update"}}
+{"state": "shown", "said": "go on until the spinner goes away", "want": {"do": "go", "until": "disappears", "what": "spinner"}}
+{"state": "playing", "said": "stop when the loading banner has gone", "want": {"do": "change", "until": "disappears", "what": "loading"}}
+{"state": "shown", "said": "till the pending label isn't there any more keep clicking", "want": {"do": "go", "until": "disappears", "what": "pending"}}
+{"state": "shown", "said": "repeat till it says out of stock somewhere", "want": {"do": "go", "until": "appears", "what": "out of stock"}}
+{"state": "playing", "said": "once it reads all caught up you can stop", "want": {"do": "change", "until": "appears", "what": "all caught up"}}
+{"state": "shown", "said": "do this until the status changes to approved", "want": {"do": "go", "until": "appears", "what": "approved"}}
+{"state": "", "said": "photo export, and pack it in when you see the words disk full", "want": {"do": "run", "until": "appears", "what": "disk full", "name": "photo export"}}
+{"state": "shown", "said": "keep going till excel opens", "want": {"do": "go", "until": "app", "what": "excel"}}
+{"state": "shown", "said": "loop it until the page has finished loading", "want": {"do": "go", "until": "app"}}
+{"state": "playing", "said": "stop as soon as the preview window closes", "want": {"do": "change", "until": "app", "what": "preview"}}
+{"state": "shown", "said": "do it till the progress bar is full", "want": {"do": "go", "until": "complete"}}
+{"state": "playing", "said": "leave it running until the upload hits hundred percent", "want": {"do": "change", "until": "complete"}}
+{"state": "shown", "said": "work your way down the list until there are no rows left", "want": {"do": "go", "until": "content"}}
+{"state": "shown", "said": "same for every line till you reach the bottom of the sheet", "want": {"do": "go", "until": "content"}}
+{"state": "shown", "said": "keep on until it looks good enough", "want": {"do": "go", "until": "unclear"}}
+{"state": "shown", "said": "do this till my boss is happy", "want": {"do": "go", "until": "unclear"}}
+{"state": "playing", "said": "stop whenever you reckon it's been sorted", "want": {"do": "change", "until": "unclear"}}
+{"state": "shown", "said": "carry on until the courier has left the warehouse", "want": {"do": "go", "until": "unclear"}}
+{"state": "", "said": "okay keep an eye on what i do now, you'll be doing this bit after me", "want": {"do": "watch"}}
+{"state": "", "said": "i'll do one by hand first and then you can take over yeah", "want": {"do": "watch"}}
+{"state": "", "said": "Just see how I am doing this entry only, then same thing you have to do", "want": {"do": "watch"}}
+{"state": "watching", "said": "right that's the whole thing, don't touch anything yet though", "want": {"do": "done"}}
+{"state": "watching", "said": "haan that's it, finished from my side", "want": {"do": "done"}}
+{"state": "watching", "said": "there you go, now you have a bash", "want": {"do": "go"}}
+{"state": "watching", "said": "and that's all there is to it really so um crack on", "want": {"do": "go"}}
+{"state": "shown", "said": "Kindly do the needful, same as I did", "want": {"do": "go"}}
+{"state": "shown", "said": "could you give that one whirl so i can check it's right", "want": {"do": "go", "times": 1}}
+{"state": "playing", "said": "hang on a sec someone's at the door", "want": {"do": "pause"}}
+{"state": "playing", "said": "wait wait i need the mouse for a minute", "want": {"do": "pause"}}
+{"state": "paused", "said": "ok i'm back, as you were", "want": {"do": "resume"}}
+{"state": "paused", "said": "you can continue no, i am done with the mouse", "want": {"do": "resume"}}
+{"state": "playing", "said": "no no no leave it, that's enough", "want": {"do": "stop"}}
+{"state": "playing", "said": "bas, no more of this", "want": {"do": "stop"}}
+{"state": "paused", "said": "actually don't bother with the rest, we're finished here", "want": {"do": "stop"}}
+{"state": "playing", "said": "once you've got to the end of this one you can call it a day", "want": {"do": "last_round"}}
+{"state": "playing", "said": "give this step a miss for now and move to the next one", "want": {"do": "skip"}}
+{"state": "paused", "said": "i already did that click myself so jump past it", "want": {"do": "skip"}}
+{"state": "playing", "said": "you've got muddled, go back to the top and begin with new entry", "want": {"do": "again"}}
+{"state": "shown", "said": "hang on to that for later and call it stock refill", "want": {"do": "save", "name": "stock refill"}}
+{"state": "playing", "said": "remember these steps as morning orders would you", "want": {"do": "save", "name": "morning orders"}}
+{"state": "", "said": "do the photo export thing for me", "want": {"do": "run", "name": "photo export"}}
+{"state": "", "said": "it's friday so get the weekly time sheet going", "want": {"do": "run", "name": "weekly timesheet"}}
+{"state": "", "said": "inventory update please, three rounds of it", "want": {"do": "run", "times": 3, "name": "inventory update"}}
+{"state": "", "said": "what all does the photo export one actually do", "want": {"do": "show", "name": "photo export"}}
+{"state": "shown", "said": "read me back what you picked up", "want": {"do": "show"}}
+{"state": "shown", "said": "take out the tab bit, we don't need it", "want": {"do": "edit", "op": "remove", "step": 3}}
+{"state": "shown", "said": "where i typed milk, let me do that part over", "want": {"do": "edit", "op": "redo", "step": 2}}
+{"state": "shown", "said": "step four needs a bit longer, the page is slow there", "want": {"do": "edit", "op": "longer", "step": 4}}
+{"state": "shown", "said": "don't hang about so much on the second one", "want": {"do": "edit", "op": "shorter", "step": 2}}
+{"state": "shown", "said": "run it but begin from the tab key, the first two are already done", "want": {"do": "go", "op": "from", "step": 3}}
+{"state": "shown", "said": "do it only up to next, leave the done button to me", "want": {"do": "go", "op": "until", "step": 4}}
+{"state": "shown", "said": "go through it but each time pick the row below the one before", "want": {"do": "go", "op": "rows"}}
+{"state": "shown", "said": "keep hitting that same row every time, don't go down the list", "want": {"do": "go", "op": "same"}}
+{"state": "shown", "said": "oh i shouldn't have changed that, put the steps back how they were", "want": {"do": "undo"}}
+{"state": "", "said": "get rid of weekly timesheet, i don't use it any more", "want": {"do": "delete", "name": "weekly timesheet"}}
+{"state": "", "said": "which ones have i taught you so far", "want": {"do": "list"}}
+{"state": "shown", "said": "scrap that, i made a mess of it", "want": {"do": "drop"}}
+{"state": "playing", "said": "how many more have you got to do", "want": {"do": "status", "aspect": "left"}}
+{"state": "playing", "said": "what number round is this", "want": {"do": "status", "aspect": "count"}}
+{"state": "playing", "said": "will this be done before lunch or what", "want": {"do": "status", "aspect": "left"}}
+{"state": "playing", "said": "how long has it been at it", "want": {"do": "status", "aspect": "count"}}
+{"state": "playing", "said": "which button are you about to press", "want": {"do": "status", "aspect": "step"}}
+{"state": "playing", "said": "where exactly are you in the sequence", "want": {"do": "status", "aspect": "step"}}
+{"state": "playing", "said": "is it all going okay", "want": {"do": "status", "aspect": "general"}}
+{"state": "playing", "said": "did that one actually go through", "want": {"do": "status", "aspect": "last"}}
+{"state": "playing", "said": "why are you just sitting there", "want": {"do": "status", "aspect": "waiting"}}
+{"state": "playing", "said": "what are you waiting on", "want": {"do": "status", "aspect": "waiting"}}
+{"state": "playing", "said": "you nearly finished or", "want": {"do": "status", "aspect": "left"}}
+{"state": "playing", "said": "how many entries you have completed till now", "want": {"do": "status", "aspect": "count"}}
+{"state": "paused", "said": "how come you've stopped", "want": {"do": "status", "aspect": "why"}}
+{"state": "paused", "said": "did i pause it or did you", "want": {"do": "status", "aspect": "why"}}
+{"state": "paused", "said": "how far did you get", "want": {"do": "status", "aspect": "count"}}
+{"state": "paused", "said": "how much is still pending", "want": {"do": "status", "aspect": "left"}}
+{"state": "paused", "said": "which step were you stuck at", "want": {"do": "status", "aspect": "step"}}
+{"state": "paused", "said": "any errors before it paused", "want": {"do": "status", "aspect": "wrong"}}
+{"state": "paused", "said": "did the one before this save properly", "want": {"do": "status", "aspect": "last"}}
+{"state": "shown", "said": "so what happened there, why did it end", "want": {"do": "status", "aspect": "why"}}
+{"state": "shown", "said": "how many did you manage in the end", "want": {"do": "status", "aspect": "count"}}
+{"state": "shown", "said": "did the final round work or not", "want": {"do": "status", "aspect": "last"}}
+{"state": "shown", "said": "was there any problem while you were doing it", "want": {"do": "status", "aspect": "wrong"}}
+{"state": "playing", "said": "how long is the flight to mumbai", "want": {"do": "none"}}
+{"state": "paused", "said": "how much battery have i got left", "want": {"do": "none"}}
+{"state": "shown", "said": "why did the match stop yesterday", "want": {"do": "none"}}
+{"state": "playing", "said": "what's my step count today", "want": {"do": "none"}}
+{"state": "", "said": "how many rounds are there in a boxing match", "want": {"do": "none"}}
+{"state": "watching", "said": "did my last email go through", "want": {"do": "none"}}
+{"state": "", "said": "play that last song again", "want": {"do": "none"}}
+{"state": "", "said": "remind me to stop at the chemist on the way home", "want": {"do": "none"}}
+{"state": "", "said": "start a timer for 12 minutes", "want": {"do": "none"}}
+{"state": "", "said": "what time does the last train to leeds go", "want": {"do": "none"}}
+{"state": "", "said": "open notes and write buy onions", "want": {"do": "none"}}
+{"state": "", "said": "can you repeat the weather, i missed it", "want": {"do": "none"}}
+{"state": "watching", "said": "turn the volume down a bit", "want": {"do": "none"}}
+{"state": "watching", "said": "text priya that i'll be ten minutes late", "want": {"do": "none"}}
+{"state": "watching", "said": "is it going to rain this evening", "want": {"do": "none"}}
+{"state": "watching", "said": "what's 18 percent of 2400", "want": {"do": "none"}}
+{"state": "watching", "said": "who won the last round of the golf", "want": {"do": "none"}}
+{"state": "shown", "said": "tell me the cricket score again", "want": {"do": "none"}}
+{"state": "shown", "said": "book a table for two at eight", "want": {"do": "none"}}
+{"state": "shown", "said": "set an alarm for half six and repeat it on weekdays", "want": {"do": "none"}}
+{"state": "shown", "said": "start playing some jazz", "want": {"do": "none"}}
+{"state": "shown", "said": "how do you say bus stop in hindi", "want": {"do": "none"}}
+{"state": "playing", "said": "when does the tour start in manchester", "want": {"do": "none"}}
+{"state": "playing", "said": "skip this song please it's awful", "want": {"do": "none"}}
+{"state": "playing", "said": "add eggs to my shopping list", "want": {"do": "none"}}
+{"state": "playing", "said": "did dad ring while i was in the shower", "want": {"do": "none"}}
+{"state": "playing", "said": "how fast can a cheetah run", "want": {"do": "none"}}
+{"state": "playing", "said": "stop the kitchen timer", "want": {"do": "none"}}
+{"state": "paused", "said": "resume my podcast from where i left off", "want": {"do": "none"}}
+{"state": "paused", "said": "what's on my calendar after lunch", "want": {"do": "none"}}
+{"state": "paused", "said": "turn on do not disturb until four", "want": {"do": "none"}}
+{"state": "paused", "said": "how many times has liverpool won the league", "want": {"do": "none"}}
+{"state": "paused", "said": "show me photos from last diwali", "want": {"do": "none"}}
+{"state": "paused", "said": "delete that voicemail from the dentist", "want": {"do": "none"}}
+{"state": "shown", "said": "run through it 25 times", "want": {"do": "go", "times": 25}}
+{"state": "shown", "said": "keep this up for 5 minutes", "want": {"do": "go", "seconds": 300}}
+{"state": "shown", "said": "do that for two hours please", "want": {"do": "go", "seconds": 7200}}
+{"state": "shown", "said": "again but three times as fast", "want": {"do": "go", "speed": 3}}
+{"state": "shown", "said": "do it ten times and wait five seconds between each one", "want": {"do": "go", "times": 10, "gap": 5}}
+{"state": "shown", "said": "give it a good ninety minutes", "want": {"do": "go", "seconds": 5400}}
+{"state": "shown", "said": "do it 12 times no sorry 15 times", "want": {"do": "go", "times": 15}}
+{"state": "shown", "said": "go at it for three quarters of an hour", "want": {"do": "go", "seconds": 2700}}
+{"state": "shown", "said": "do it twice at half speed", "want": {"do": "go", "times": 2, "speed": 0.5}}
+{"state": "shown", "said": "do it a hundred and twenty times back to back", "want": {"do": "go", "times": 120}}
+{"state": "shown", "said": "thrice please", "want": {"do": "go", "times": 3}}
+{"state": "playing", "said": "do ten more", "want": {"do": "change", "times": 10, "extra": true}}
+{"state": "playing", "said": "keep going for another 15 minutes", "want": {"do": "change", "seconds": 900, "extra": true}}
+{"state": "playing", "said": "make it 50 times instead", "want": {"do": "change", "times": 50}}
+{"state": "playing", "said": "go back to normal speed", "want": {"do": "change", "speed": 1}}
+{"state": "playing", "said": "wait 3 seconds between rounds", "want": {"do": "change", "gap": 3}}
+{"state": "playing", "said": "tack on another half a dozen", "want": {"do": "change", "times": 6, "extra": true}}
+{"state": "playing", "said": "actually only do it for 20 minutes in total", "want": {"do": "change", "seconds": 1200}}
+{"state": "playing", "said": "go four times quicker", "want": {"do": "change", "speed": 4}}
+{"state": "paused", "said": "continue and do 5 more", "want": {"do": "resume", "times": 5, "extra": true}}
+{"state": "paused", "said": "carry on for another two minutes", "want": {"do": "resume", "seconds": 120, "extra": true}}
+{"state": "paused", "said": "resume at double speed", "want": {"do": "resume", "speed": 2}}
+{"state": "paused", "said": "pick it back up but um only for a quarter of an hour", "want": {"do": "resume", "seconds": 900}}
+{"state": "watching", "said": "okay that's it do it 30 times", "want": {"do": "go", "times": 30}}
+{"state": "watching", "said": "done now keep doing that for an hour", "want": {"do": "go", "seconds": 3600}}
+{"state": "watching", "said": "right that's me finished now you have a go at it uh say forty times", "want": {"do": "go", "times": 40}}
+{"state": "", "said": "watch me and then repeat it 6 times", "want": {"do": "watch", "times": 6}}
+{"state": "", "said": "run the photo export for one hour and fifteen minutes", "want": {"do": "run", "seconds": 4500, "name": "photo export"}}
+{"state": "", "said": "do the weekly timesheet a couple of times would you", "want": {"do": "run", "times": 2, "name": "weekly timesheet"}}
+{"state": "shown", "said": "keep repeating that until I tell you it's enough", "want": {"do": "go", "until": "user"}}
+{"state": "shown", "said": "repeat this until the Submit button shows up", "want": {"do": "go", "until": "appears", "what": "submit"}}
+{"state": "shown", "said": "do it until you see the words out of stock on the screen", "want": {"do": "go", "until": "appears", "what": "out of stock"}}
+{"state": "shown", "said": "keep going until the spinner goes away", "want": {"do": "go", "until": "disappears", "what": "spinner"}}
+{"state": "shown", "said": "um do that one till you uh run out of list", "want": {"do": "go", "until": "content"}}
+{"state": "shown", "said": "keep doing it until the Continue button can be clicked", "want": {"do": "go", "until": "enabled", "what": "continue"}}
+{"state": "shown", "said": "do this until Photoshop quits", "want": {"do": "go", "until": "app", "what": "photoshop"}}
+{"state": "shown", "said": "do it and stop after 35 times", "want": {"do": "go", "times": 35}}
+{"state": "shown", "said": "keep doing it but stop if a warning pops up", "want": {"do": "go", "until": "appears", "what": "warning"}}
+{"state": "shown", "said": "keep at it till the cows come home", "want": {"do": "go", "until": "user"}}
+{"state": "shown", "said": "do it over and over until it's sort of good enough", "want": {"do": "go", "until": "unclear"}}
+{"state": "shown", "said": "plough through till there's no rows left to do", "want": {"do": "go", "until": "content"}}
+{"state": "playing", "said": "just keep ticking over until I give you a shout", "want": {"do": "change", "until": "user"}}
+{"state": "playing", "said": "stop when it says payment received", "want": {"do": "change", "until": "appears", "what": "payment received"}}
+{"state": "playing", "said": "stop when the progress gets to 100 percent", "want": {"do": "change", "until": "complete"}}
+{"state": "playing", "said": "once the cancel button vanishes you can pack it in", "want": {"do": "change", "until": "disappears", "what": "cancel"}}
+{"state": "playing", "said": "knock off after 20 minutes", "want": {"do": "change", "seconds": 1200}}
+{"state": "playing", "said": "keep going until you reach the bottom of the page", "want": {"do": "change", "until": "content"}}
+{"state": "paused", "said": "carry on until the Finish button appears", "want": {"do": "resume", "until": "appears", "what": "finish"}}
+{"state": "paused", "said": "continue until I ask you to stop", "want": {"do": "resume", "until": "user"}}
+{"state": "paused", "said": "get going again and quit when Excel shuts", "want": {"do": "resume", "until": "app", "what": "excel"}}
+{"state": "paused", "said": "keep going till the word completed comes up on the screen", "want": {"do": "resume", "until": "appears", "what": "completed"}}
+{"state": "watching", "said": "okay now repeat that until I say stop", "want": {"do": "go", "until": "user"}}
+{"state": "watching", "said": "that's it keep doing it until the loading message is gone", "want": {"do": "go", "until": "disappears", "what": "loading"}}
+{"state": "watching", "said": "all yours now just keep churning until every last photo is done", "want": {"do": "go", "until": "content"}}
+{"state": "watching", "said": "done now do it until the Save button becomes active", "want": {"do": "go", "until": "enabled", "what": "save"}}
+{"state": "", "said": "watch me and then keep doing it until I stop you", "want": {"do": "watch", "until": "user"}}
+{"state": "", "said": "run the inventory update until the end of the sheet", "want": {"do": "run", "until": "content", "name": "inventory update"}}
+{"state": "", "said": "watch this and repeat it until the upload bar hits a hundred percent", "want": {"do": "watch", "until": "complete"}}
+{"state": "", "said": "do the photo export over and over until I holler", "want": {"do": "run", "until": "user", "name": "photo export"}}
+{"state": "", "said": "watch me do this", "want": {"do": "watch"}}
+{"state": "", "said": "okay watch what I'm doing and then do it 15 times", "want": {"do": "watch", "times": 15}}
+{"state": "", "said": "let me show you how it's done mate keep your eyes on my clicks", "want": {"do": "watch"}}
+{"state": "", "said": "um so I'm gonna click through something have a look and then you take over", "want": {"do": "watch"}}
+{"state": "", "said": "run the weekly timesheet", "want": {"do": "run", "name": "weekly timesheet"}}
+{"state": "", "said": "could you please do my photo export routine four times", "want": {"do": "run", "times": 4, "name": "photo export"}}
+{"state": "", "said": "fire up the inventory update one will ya", "want": {"do": "run", "name": "inventory update"}}
+{"state": "", "said": "in the photo export routine take out the last step", "want": {"do": "edit", "op": "remove", "step": 5}}
+{"state": "", "said": "start the inventory update and keep it going until I tell you to stop", "want": {"do": "run", "until": "user", "name": "inventory update"}}
+{"state": "watching", "said": "okay I'm done now you do it", "want": {"do": "go"}}
+{"state": "watching", "said": "right that's the lot off you go", "want": {"do": "go"}}
+{"state": "watching", "said": "that's all do it again for me please", "want": {"do": "go"}}
+{"state": "watching", "said": "I've finished showing you now repeat it 8 times", "want": {"do": "go", "times": 8}}
+{"state": "watching", "said": "save that as expense entry", "want": {"do": "save", "name": "expense entry"}}
+{"state": "watching", "said": "there you have it over to you", "want": {"do": "go"}}
+{"state": "shown", "said": "do the same thing again", "want": {"do": "go"}}
+{"state": "shown", "said": "save it and call it invoice upload", "want": {"do": "save", "name": "invoice upload"}}
+{"state": "shown", "said": "stick that in your memory as Friday backup", "want": {"do": "save", "name": "friday backup"}}
+{"state": "shown", "said": "leave out the tab press", "want": {"do": "edit", "op": "remove", "step": 3}}
+{"state": "shown", "said": "start from where I click Next", "want": {"do": "go", "op": "from", "step": 4}}
+{"state": "shown", "said": "only go up to typing milk", "want": {"do": "go", "op": "until", "step": 2}}
+{"state": "shown", "said": "do it again but slower", "want": {"do": "go", "pace": "down"}}
+{"state": "shown", "said": "no the first click is wrong let me show you that one again", "want": {"do": "edit", "op": "redo", "step": 1}}
+{"state": "shown", "said": "wait a bit longer before you click Done", "want": {"do": "edit", "op": "longer", "step": 5}}
+{"state": "shown", "said": "go down one row every time you repeat it", "want": {"do": "edit", "op": "rows"}}
+{"state": "shown", "said": "don't bother with the first two bits just do the rest", "want": {"do": "go", "op": "from", "step": 3}}
+{"state": "shown", "said": "undo that last correction", "want": {"do": "undo"}}
+{"state": "shown", "said": "have another crack at it", "want": {"do": "go"}}
+{"state": "playing", "said": "that's enough now", "want": {"do": "stop"}}
+{"state": "playing", "said": "stop once this round is done", "want": {"do": "last_round"}}
+{"state": "playing", "said": "make this one your last lap", "want": {"do": "last_round"}}
+{"state": "playing", "said": "slow down please", "want": {"do": "change", "pace": "down"}}
+{"state": "playing", "said": "don't wait so long before clicking Next", "want": {"do": "edit", "op": "shorter", "step": 4}}
+{"state": "playing", "said": "whoa whoa whoa knock it off", "want": {"do": "stop"}}
+{"state": "playing", "said": "chuck out the tab bit you don't need it", "want": {"do": "edit", "op": "remove", "step": 3}}
+{"state": "playing", "said": "yaar don't go so fast it's missing things", "want": {"do": "change", "pace": "down"}}
+{"state": "paused", "said": "okay continue", "want": {"do": "resume"}}
+{"state": "paused", "said": "carry on from where you stopped", "want": {"do": "resume"}}
+{"state": "paused", "said": "no don't continue just stop it completely", "want": {"do": "stop"}}
+{"state": "paused", "said": "skip this step and carry on", "want": {"do": "skip"}}
+{"state": "paused", "said": "righto back to it", "want": {"do": "resume"}}
+{"state": "paused", "said": "nah scrap it I've finished with this", "want": {"do": "stop"}}
+{"state": "paused", "said": "save this routine as stock count", "want": {"do": "save", "name": "stock count"}}
+{"state": "paused", "said": "as you were", "want": {"do": "resume"}}
+{"state": "playing", "said": "how many rounds are left", "want": {"do": "status", "aspect": "left"}}
+{"state": "playing", "said": "how long until you're finished", "want": {"do": "status", "aspect": "left"}}
+{"state": "playing", "said": "how many rounds have you finished", "want": {"do": "status", "aspect": "count"}}
+{"state": "playing", "said": "which step is this", "want": {"do": "status", "aspect": "step"}}
+{"state": "playing", "said": "what are you waiting for", "want": {"do": "status", "aspect": "waiting"}}
+{"state": "playing", "said": "did that last one work", "want": {"do": "status", "aspect": "last"}}
+{"state": "playing", "said": "is something wrong", "want": {"do": "status", "aspect": "wrong"}}
+{"state": "playing", "said": "how much time do you still need", "want": {"do": "status", "aspect": "left"}}
+{"state": "playing", "said": "what number are we up to", "want": {"do": "status", "aspect": "count"}}
+{"state": "playing", "said": "are we nearly there yet", "want": {"do": "status", "aspect": "left"}}
+{"state": "playing", "said": "how far through are you", "want": {"do": "status", "aspect": "left"}}
+{"state": "playing", "said": "what's the hold up", "want": {"do": "status", "aspect": "waiting"}}
+{"state": "paused", "said": "why have you stopped", "want": {"do": "status", "aspect": "why"}}
+{"state": "paused", "said": "how many did you get through", "want": {"do": "status", "aspect": "count"}}
+{"state": "paused", "said": "what step did you stop on", "want": {"do": "status", "aspect": "step"}}
+{"state": "paused", "said": "how many are left to do", "want": {"do": "status", "aspect": "left"}}
+{"state": "paused", "said": "are you waiting on me", "want": {"do": "status", "aspect": "waiting"}}
+{"state": "paused", "said": "did the last one go through before you paused", "want": {"do": "status", "aspect": "last"}}
+{"state": "paused", "said": "what's the matter why aren't you moving", "want": {"do": "status", "aspect": "why"}}
+{"state": "paused", "said": "so uh where had you got up to", "want": {"do": "status", "aspect": "step"}}
+{"state": "shown", "said": "how many times did you do it in the end", "want": {"do": "status", "aspect": "count"}}
+{"state": "shown", "said": "what happened why did you quit early", "want": {"do": "status", "aspect": "why"}}
+{"state": "shown", "said": "did it finish the last round properly", "want": {"do": "status", "aspect": "last"}}
+{"state": "shown", "said": "did anything go pear shaped", "want": {"do": "status", "aspect": "wrong"}}
+{"state": "shown", "said": "what was the final tally on that", "want": {"do": "status", "aspect": "count"}}
+{"state": "playing", "said": "skip to the next song", "want": {"do": "none"}}
+{"state": "playing", "said": "cancel my pasta timer", "want": {"do": "none"}}
+{"state": "playing", "said": "what time does the last train to Brighton leave", "want": {"do": "none"}}
+{"state": "playing", "said": "text Priya that I'll be ten minutes late", "want": {"do": "none"}}
+{"state": "playing", "said": "will I need a brolly again this arvo", "want": {"do": "none"}}
+{"state": "playing", "said": "read me that last message from dad again", "want": {"do": "none"}}
+{"state": "paused", "said": "pause the music", "want": {"do": "none"}}
+{"state": "paused", "said": "continue the podcast I was listening to", "want": {"do": "none"}}
+{"state": "paused", "said": "turn off the living room lights", "want": {"do": "none"}}
+{"state": "paused", "said": "how long does it take to boil an egg", "want": {"do": "none"}}
+{"state": "paused", "said": "what's the next thing on my calendar", "want": {"do": "none"}}
+{"state": "paused", "said": "resume my audiobook from the last chapter", "want": {"do": "none"}}
+{"state": "paused", "said": "remind me to carry on with the tax stuff tomorrow", "want": {"do": "none"}}
+{"state": "paused", "said": "be a love and stop my phone ringing for a bit", "want": {"do": "none"}}
+{"state": "watching", "said": "what's 15 percent of 240", "want": {"do": "none"}}
+{"state": "watching", "said": "play that song again", "want": {"do": "none"}}
+{"state": "watching", "said": "chuck on some Fleetwood Mac would ya", "want": {"do": "none"}}
+{"state": "watching", "said": "what can I watch on Netflix tonight", "want": {"do": "none"}}
+{"state": "watching", "said": "turn the brightness up a bit", "want": {"do": "none"}}
+{"state": "watching", "said": "how do you spell rhythm", "want": {"do": "none"}}
+{"state": "watching", "said": "um who was that actor in the last James Bond film", "want": {"do": "none"}}
+{"state": "watching", "said": "add batteries to the shopping list before I forget", "want": {"do": "none"}}
+{"state": "shown", "said": "set an alarm for half six tomorrow morning", "want": {"do": "none"}}
+{"state": "shown", "said": "call mum", "want": {"do": "none"}}
+{"state": "shown", "said": "take a note the plumber is coming on Tuesday", "want": {"do": "none"}}
+{"state": "shown", "said": "where's the nearest bus stop", "want": {"do": "none"}}
+{"state": "shown", "said": "say that last sentence again I didn't catch it", "want": {"do": "none"}}
+{"state": "shown", "said": "what's a good recipe for banana bread", "want": {"do": "none"}}
+{"state": "shown", "said": "what are the steps to reset my router", "want": {"do": "none"}}
+{"state": "", "said": "watch out for any emails from the bank and tell me", "want": {"do": "none"}}
+{"state": "", "said": "start my stopwatch", "want": {"do": "none"}}
+{"state": "", "said": "don't let me sleep past seven", "want": {"do": "none"}}
+{"state": "", "said": "play the next episode", "want": {"do": "none"}}
+{"state": "", "said": "keep the heating on until nine o'clock", "want": {"do": "none"}}
+{"state": "", "said": "how long until Christmas", "want": {"do": "none"}}
+{"state": "", "said": "stop notifications for an hour", "want": {"do": "none"}}
+{"state": "", "said": "put this song on repeat", "want": {"do": "none"}}
+{"state": "paused", "said": "Try that step again.", "want": {"do": "retry"}}
+{"state": "paused", "said": "give that click another go", "want": {"do": "retry"}}
+{"state": "paused", "said": "have another stab at the step you're on", "want": {"do": "retry"}}
+{"state": "paused", "said": "I fixed it, continue.", "want": {"do": "resume"}}
+{"state": "paused", "said": "sorted that out for you, off you go again", "want": {"do": "resume"}}
+{"state": "paused", "said": "okay the popup's gone now, carry on", "want": {"do": "resume"}}
+{"state": "paused", "said": "Continue from where you stopped.", "want": {"do": "resume"}}
+{"state": "paused", "said": "Skip this one.", "want": {"do": "skip"}}
+{"state": "paused", "said": "never mind that step, go on to the next", "want": {"do": "skip"}}
+{"state": "paused", "said": "Show me where you're stuck.", "want": {"do": "status", "aspect": "waiting"}}
+{"state": "paused", "said": "what are you hung up on", "want": {"do": "status", "aspect": "waiting"}}
+{"state": "paused", "said": "which button can't you find", "want": {"do": "status", "aspect": "waiting"}}
+{"state": "paused", "said": "That button moved.", "want": {"do": "retry"}}
+{"state": "paused", "said": "they've put the button somewhere else, it's further down now", "want": {"do": "retry"}}
+{"state": "shown", "said": "Let me show you another one.", "want": {"do": "watch"}}
+{"state": "shown", "said": "watch me do a second one so you get the idea", "want": {"do": "watch"}}
+{"state": "shown", "said": "I'll do it once more with a different name", "want": {"do": "watch"}}
+{"state": "shown", "said": "Let me show you this part again: the typing.", "want": {"do": "edit", "op": "redo"}}
+{"state": "playing", "said": "Do the next row instead.", "want": {"do": "edit", "op": "rows"}}
+{"state": "playing", "said": "Go twice as fast, but only for this run.", "want": {"do": "change", "for_now": true}}
+{"state": "shown", "said": "Leave out the tab press, just this time.", "want": {"do": "edit", "for_now": true}}
+{"state": "playing", "said": "Remember that for next time.", "want": {"do": "save"}}
+{"state": "shown", "said": "Go through the names in the spreadsheet I have open, one per round.", "want": {"do": "go", "source": "spreadsheet"}}
+{"state": "shown", "said": "do it for every line of the text file guests on my desktop", "want": {"do": "go", "source": "guests"}}
+{"state": "shown", "said": "use the list I copied", "want": {"do": "go", "source": "copied"}}
+{"state": "shown", "said": "do it for apples, pears and plums", "want": {"do": "go", "source": "apples, pears and plums"}}
+{"state": "shown", "said": "Knock off after twenty minutes.", "want": {"do": "go", "seconds": 1200}}
+{"state": "playing", "said": "Finish this one and call it a day.", "want": {"do": "last_round"}}
+{"state": "playing", "said": "Once that disappears, carry on.", "want": {"do": "edit"}}
+{"state": "shown", "said": "Do what I showed you earlier, except the last part.", "want": {"do": "go", "op": "remove", "step": -1}}
+{"state": "shown", "said": "Take over from here.", "want": {"do": "go"}}
+{"state": "", "said": "I'll do one by hand first, then you take over.", "want": {"do": "watch"}}
+{"state": "shown", "said": "Keep at it until there's nothing left.", "want": {"do": "go", "until": "content"}}
+{"state": "shown", "said": "Don't click Done until it becomes available.", "want": {"do": "edit"}}
+{"state": "shown", "said": "Wait for the page to load before Next.", "want": {"do": "edit"}}
+{"state": "paused", "said": "Try calling Mom again.", "want": {"do": "none"}}
+{"state": "paused", "said": "show me where my downloads are", "want": {"do": "none"}}
+{"state": "shown", "said": "Open the spreadsheet with the names.", "want": {"do": "none"}}
+{"state": "shown", "said": "Read me the list I copied.", "want": {"do": "none"}}
+{"state": "paused", "said": "try ringing the dentist again", "want": {"do": "none"}}
+{"state": "paused", "said": "start writing an email to Sam", "want": {"do": "none"}}
+{"state": "playing", "said": "message Dad that I'm on my way", "want": {"do": "none"}}
+{"state": "playing", "said": "add milk to the shopping list", "want": {"do": "none"}}
+{"state": "shown", "said": "take a screenshot", "want": {"do": "none"}}
+{"state": "paused", "said": "the window was hiding it, have another look", "want": {"do": "retry"}}
+{"state": "playing", "said": "stop this now please", "want": {"do": "stop"}}
+{"state": "playing", "said": "for heaven's sake just stop", "want": {"do": "stop"}}
+{"state": "", "said": "as soon as that coin pops up anywhere, tap it", "want": {"do": "watch", "each": "click"}}
+{"state": "", "said": "there is an icon that comes and goes in this window, hit it every time", "want": {"do": "watch", "each": "click"}}
+{"state": "", "said": "keep an eye out for a badge I am going to point at and press it each time", "want": {"do": "watch", "each": "click"}}
+{"state": "", "said": "look out for this one for a quarter of an hour and click it", "want": {"do": "watch", "each": "click"}}
+{"state": "", "said": "any time this sign turns up let me know", "want": {"do": "watch", "each": "tell"}}
+{"state": "", "said": "count how often this little flag shows its face", "want": {"do": "watch", "each": "count"}}
+{"state": "", "said": "whenever this pops up get rid of it by clicking it, up to fifteen times", "want": {"do": "watch", "each": "click", "times": 15}}
+{"state": "", "said": "whenever it rains remind me to close the window", "want": {"do": "none"}}
+{"state": "", "said": "tell me each time my brother writes", "want": {"do": "none"}}
+{"state": "", "said": "as soon as the download is done open the folder", "want": {"do": "none"}}
+{"state": "", "said": "look for flights to Goa next month", "want": {"do": "none"}}
+{"state": "", "said": "keep an eye on the cricket score", "want": {"do": "none"}}
+{"state": "", "said": "every time I say lights turn on the lamp", "want": {"do": "none"}}
+{"state": "shown", "said": "that thing jumps around, so tap it wherever it turns up", "want": {"do": "go", "each": "click"}}
+{"state": "shown", "said": "each time another one of those comes up, press it", "want": {"do": "go", "each": "click"}}
+{"state": "shown", "said": "be on the lookout for that for twenty five minutes and hit it", "want": {"do": "go", "each": "click"}}
+{"state": "shown", "said": "don't press it, just say when one is there", "want": {"do": "go", "each": "tell"}}
+{"state": "shown", "said": "only keep a tally of how many show up", "want": {"do": "go", "each": "count"}}
+{"state": "shown", "said": "catch the next eight that pop up", "want": {"do": "go", "each": "click", "times": 8}}
+{"state": "shown", "said": "as often as that symbol appears click it, till I tell you to stop", "want": {"do": "go", "each": "click", "until": "user"}}
+{"state": "shown", "said": "get every one of those as it comes, until it says round over", "want": {"do": "go", "each": "click", "until": "appears", "what": "round over"}}
+{"state": "shown", "said": "press that ten times", "want": {"do": "go", "times": 10}}
+{"state": "shown", "said": "click it every five seconds", "want": {"do": "go"}}
+{"state": "shown", "said": "keep clicking that for two minutes", "want": {"do": "go"}}
+{"state": "shown", "said": "every time the page is loaded do the whole thing again", "want": {"do": "go"}}
+{"state": "watching", "said": "that is the one, tap it any time it turns up", "want": {"do": "go", "each": "click"}}
+{"state": "watching", "said": "okay that is the icon, whenever you spot it give it a click", "want": {"do": "go", "each": "click"}}
+{"state": "watching", "said": "this is it, shout when another one comes", "want": {"do": "go", "each": "tell"}}
+{"state": "watching", "said": "right, look out for those and press them, for six minutes", "want": {"do": "go", "each": "click"}}
+{"state": "playing", "said": "how often has it come up so far", "want": {"do": "status", "aspect": "found"}}
+{"state": "playing", "said": "how many of them have you spotted", "want": {"do": "status", "aspect": "found"}}
+{"state": "playing", "said": "did any get past you", "want": {"do": "status", "aspect": "missed"}}
+{"state": "playing", "said": "how many slipped through", "want": {"do": "status", "aspect": "missed"}}
+{"state": "playing", "said": "what made you leave that one alone", "want": {"do": "status", "aspect": "why"}}
+{"state": "playing", "said": "you let one go, how come", "want": {"do": "status", "aspect": "why"}}
+{"state": "playing", "said": "how many did you press", "want": {"do": "status", "aspect": "count"}}
+{"state": "playing", "said": "let this one be and take the one after", "want": {"do": "skip"}}
+{"state": "playing", "said": "don't bother with the one that is there now", "want": {"do": "skip"}}
+{"state": "playing", "said": "nothing but that exact one, leave the lookalikes", "want": {"do": "edit", "op": "same"}}
+{"state": "playing", "said": "forget the others, I only want the one I showed you", "want": {"do": "edit", "op": "same"}}
+{"state": "playing", "said": "one more of those and then finish", "want": {"do": "last_round"}}
+{"state": "playing", "said": "from now on don't click them, just let me know", "want": {"do": "change", "each": "tell"}}
+{"state": "playing", "said": "start pressing them too", "want": {"do": "change", "each": "click"}}
+{"state": "playing", "said": "keep looking out for it another ten minutes", "want": {"do": "change"}}
+{"state": "", "said": "be on the lookout for this one", "want": {"do": "watch", "each": "click"}}
+{"state": "shown", "said": "look out for it", "want": {"do": "go", "each": "click"}}
+{"state": "shown", "said": "keep searching for that one for half an hour", "want": {"do": "go", "each": "click"}}
+{"state": "shown", "said": "say something if there is another one", "want": {"do": "go", "each": "tell"}}
+{"state": "playing", "said": "hold off until another one comes", "want": {"do": "skip"}}
+{"state": "playing", "said": "get one last one and call it a day", "want": {"do": "last_round"}}
+{"state": "shown", "said": "search for those for the next five minutes", "want": {"do": "go", "each": "click"}}
+{"state": "shown", "said": "go on hunting for that one while I am away", "want": {"do": "go", "each": "click"}}
+{"state": "shown", "said": "let me know in case it shows itself once more", "want": {"do": "go", "each": "tell"}}
+{"state": "playing", "said": "sit tight for the one that comes after this", "want": {"do": "skip"}}
+{"state": "playing", "said": "why wasn't the last one pressed", "want": {"do": "status", "aspect": "why"}}
+{"state": "playing", "said": "what was the matter with the one you left out", "want": {"do": "status", "aspect": "why"}}
+{"state": "shown", "said": "same again but with tea, coffee and sugar", "want": {"do": "go", "source": "tea, coffee and sugar"}}
+{"state": "shown", "said": "once for ravi, once for meera and once for john", "want": {"do": "go", "source": "ravi, meera, john"}}
+{"state": "shown", "said": "first round forty, next round sixty, then ninety", "want": {"do": "go", "source": "forty, sixty, ninety"}}
+{"state": "shown", "said": "instead of that word put in small, medium, large", "want": {"do": "go", "source": "small, medium, large"}}
+{"state": "shown", "said": "replace what I typed by january, february and march", "want": {"do": "go", "source": "january, february and march"}}
+{"state": "watching", "said": "that's all there is to it, now with london, paris and rome", "want": {"do": "go", "source": "london, paris and rome"}}
+{"state": "watching", "said": "over to you, for the kitchen, the hall and the garage", "want": {"do": "go", "source": "the kitchen, the hall and the garage"}}
+{"state": "shown", "said": "type eleven, twenty two, thirty three, a different one each go", "want": {"do": "go", "source": "eleven, twenty two, thirty three"}}
+{"state": "shown", "said": "the values sit in a file called suppliers on my desktop, go through them", "want": {"do": "go", "source": "file called suppliers on my desktop"}}
+{"state": "shown", "said": "take what I type from the column that says phone", "want": {"do": "go", "source": "column that says phone"}}
+{"state": "shown", "said": "use every line of the bit I just copied", "want": {"do": "go", "source": "the bit i just copied"}}
+{"state": "shown", "said": "the text for each round is in the note called shopping", "want": {"do": "go", "source": "the note called shopping"}}
+{"state": "shown", "said": "work through the codes tab of my stock sheet", "want": {"do": "go", "source": "codes tab of my stock sheet"}}
+{"state": "shown", "said": "first five lines of names dot txt only", "want": {"do": "go", "times": 5, "source": "names dot txt"}}
+{"state": "shown", "said": "take b two, then b three and so on, and type it in each time", "want": {"do": "go", "source": "b two, then b three and so on"}}
+{"state": "shown", "said": "all the customer numbers from the pdf that's open", "want": {"do": "go", "source": "the pdf that's open"}}
+{"state": "shown", "said": "fetch the titles one at a time from the spreadsheet in the window next to it", "want": {"do": "go", "source": "the spreadsheet in the window next to it"}}
+{"state": "watching", "said": "there, that's one, do the others that are in clients dot csv", "want": {"do": "go", "source": "clients dot csv"}}
+{"state": "shown", "said": "there's a document named addresses, take the next one from it every time", "want": {"do": "go", "source": "document named addresses"}}
+{"state": "shown", "said": "keep pressing on till the backup's through", "want": {"do": "go", "until": "complete", "what": "backup"}}
+{"state": "shown", "said": "until the install is over and done with", "want": {"do": "go", "until": "complete", "what": "install"}}
+{"state": "paused", "said": "from now on the end is when the render has finished", "want": {"do": "change", "until": "complete", "what": "render"}}
+{"state": "playing", "said": "go on until the copying is done", "want": {"do": "change", "until": "complete", "what": "copying"}}
+{"state": "", "said": "backup check, over and over till the scan has run its course", "want": {"do": "run", "name": "backup check", "until": "complete", "what": "scan"}}
+{"state": "", "said": "get backup check going and don't stop before spotify is shut", "want": {"do": "run", "name": "backup check", "until": "app", "what": "spotify"}}
+{"state": "", "said": "backup check till the send button comes to life", "want": {"do": "run", "name": "backup check", "until": "enabled", "what": "send button"}}
+{"state": "", "said": "backup check, keep on until the red warning clears", "want": {"do": "run", "name": "backup check", "until": "disappears", "what": "red warning"}}
+{"state": "", "said": "backup check until I'm pleased with it", "want": {"do": "run", "name": "backup check", "until": "unclear"}}
+{"state": "paused", "said": "other rule now, go until the message has disappeared", "want": {"do": "change", "until": "disappears", "what": "message"}}
+{"state": "shown", "said": "crack on till I yell", "want": {"do": "go", "until": "user"}}
+{"state": "paused", "said": "give it one more try", "want": {"do": "retry"}}
+{"state": "paused", "said": "now have another go", "want": {"do": "retry"}}
+{"state": "paused", "said": "never mind this row, carry on with the one after", "want": {"do": "skip"}}
+{"state": "paused", "said": "let me show you that one click anew", "want": {"do": "edit", "op": "redo"}}
+{"state": "paused", "said": "throw it out, I'll demonstrate everything from scratch", "want": {"do": "watch"}}
+{"state": "paused", "said": "what's the trouble", "want": {"do": "status", "aspect": "wrong"}}
+{"state": "paused", "said": "is anything the matter with this window", "want": {"do": "status", "aspect": "wrong"}}
+{"state": "paused", "said": "how many did you get done before it went wrong", "want": {"do": "status", "aspect": "count"}}
+{"state": "shown", "said": "did anything fail", "want": {"do": "status", "aspect": "wrong"}}
+{"state": "shown", "said": "what was the error in that one", "want": {"do": "status", "aspect": "wrong"}}
+{"state": "shown", "said": "the last click was a mistake, let me redo that bit", "want": {"do": "edit", "op": "redo", "step": -1}}
+{"state": "playing", "said": "you forgot a word there, start this round over", "want": {"do": "again"}}
+{"state": "playing", "said": "when will you be finished", "want": {"do": "status", "aspect": "left"}}
+{"state": "playing", "said": "why did you hesitate just then", "want": {"do": "status", "aspect": "general"}}
+{"state": "shown", "said": "hold my place in the queue, back in a minute", "want": {"do": "none"}}
+{"state": "shown", "said": "take back the last sentence I wrote in pages", "want": {"do": "none"}}
+{"state": "shown", "said": "look out, there's coffee on the desk", "want": {"do": "none"}}
+{"state": "shown", "said": "open the attachment in dad's email", "want": {"do": "none"}}
+{"state": "shown", "said": "tell me the steps for changing a tyre", "want": {"do": "none"}}
+{"state": "playing", "said": "at which station do I change for the airport", "want": {"do": "none"}}
+{"state": "shown", "said": "there's no need to do that again", "want": {"do": "none"}}
+{"state": "shown", "said": "how do I reset my phone", "want": {"do": "none"}}
+{"state": "paused", "said": "how many goals did messi score", "want": {"do": "none"}}
+{"state": "playing", "said": "sixty I said, not sixteen", "want": {"do": "change", "times": 60}}
+{"state": "playing", "said": "bring it down to four minutes", "want": {"do": "change", "seconds": 240}}
+{"state": "shown", "said": "did all of them get through okay", "want": {"do": "status", "aspect": "general"}}
+{"state": "shown", "said": "no, stay on the one row, don't move on", "want": {"do": "edit", "op": "same"}}
+{"state": "", "said": "get rid of the photo export, I don't need it now", "want": {"do": "delete", "name": "photo export"}}
+{"state": "", "said": "what have you got saved from me", "want": {"do": "list"}}
+{"state": "shown", "said": "do twenty of these at full tilt", "want": {"do": "go", "times": 20, "pace": "up"}}
+{"state": "shown", "said": "go at it till you hear my voice", "want": {"do": "go", "until": "user"}}
+{"state": "shown", "said": "give me a nudge whenever another one of these is there", "want": {"do": "go", "each": "tell"}}
+{"state": "shown", "said": "if it shows its face once more let me know", "want": {"do": "go", "each": "tell"}}
+{"state": "watching", "said": "say something as soon as you spot another one like it", "want": {"do": "go", "each": "tell"}}
+{"state": "watching", "said": "that's what it looks like, keep a tally of how often it's up", "want": {"do": "go", "each": "count"}}
+{"state": "playing", "said": "from here on don't press, just report them", "want": {"do": "change", "each": "tell"}}
+{"state": "playing", "said": "leave them alone and simply tally them", "want": {"do": "change", "each": "count"}}
+{"state": "playing", "said": "how come you let that last one go", "want": {"do": "status", "aspect": "why"}}
+{"state": "playing", "said": "what made you pass over the one just now", "want": {"do": "status", "aspect": "why"}}
+{"state": "playing", "said": "have any slipped by you", "want": {"do": "status", "aspect": "missed"}}
+{"state": "playing", "said": "how often has it been up so far", "want": {"do": "status", "aspect": "found"}}
+{"state": "shown", "said": "can I redo the second click, I slipped", "want": {"do": "edit", "op": "redo", "step": 2}}
+{"state": "shown", "said": "move one line down each round", "want": {"do": "edit", "op": "rows"}}
+{"state": "paused", "said": "right, on with it", "want": {"do": "resume"}}
+{"state": "paused", "said": "clear all that and do this entry anew", "want": {"do": "again"}}
+{"state": "paused", "said": "forget it, I'll demonstrate the whole thing to you once more", "want": {"do": "watch"}}
+{"state": "playing", "said": "that one's done already, take the next", "want": {"do": "skip"}}
+{"state": "playing", "said": "no more invoices or fifty rounds, whichever is first", "want": {"do": "change", "times": 50, "until": "content"}}
+{"state": "shown", "said": "all yours, and slowly please", "want": {"do": "go", "pace": "down"}}
+{"state": "shown", "said": "did it go through", "want": {"do": "status", "aspect": "general"}}
+{"state": "", "said": "tell me everything you've learned from me", "want": {"do": "list"}}
+{"state": "shown", "said": "the rows are in stock dot csv, do them all", "want": {"do": "go", "source": "stock dot csv"}}
+{"state": "watching", "said": "clear, good, then now the whole of column c", "want": {"do": "go", "source": "column c"}}
+{"state": "", "said": "photo export for spring, summer and autumn", "want": {"do": "run", "name": "photo export", "source": "spring, summer and autumn"}}
+{"state": "shown", "said": "just the count of how often it shows, hands off", "want": {"do": "go", "each": "count"}}
+{"state": "shown", "said": "press it the one time it comes and leave it at that", "want": {"do": "go", "each": "click", "times": 1}}
+{"state": "", "said": "I'll point at something now, tell me each time it's back, don't press it", "want": {"do": "watch", "each": "tell"}}
+{"state": "paused", "said": "look for it once more from now", "want": {"do": "resume"}}
+{"state": "playing", "said": "how many did you really press", "want": {"do": "status", "aspect": "count"}}
+{"state": "playing", "said": "quit pressing them, simply tell me instead", "want": {"do": "change", "each": "tell"}}
+{"state": "playing", "said": "no more pressing, let me know and I'll do it", "want": {"do": "change", "each": "tell"}}
+{"state": "playing", "said": "go back to pressing it yourself", "want": {"do": "change", "each": "click"}}
+{"state": "playing", "said": "Grandpa, put that down before you drop it", "want": {"do": "none"}, "about": "others"}
+{"state": "playing", "said": "give your sister a turn now, Leo", "want": {"do": "none"}, "about": "others"}
+{"state": "playing", "said": "no Max, off the sofa", "want": {"do": "none"}, "about": "others"}
+{"state": "playing", "said": "can you two keep the noise down in there", "want": {"do": "none"}, "about": "others"}
+{"state": "playing", "said": "are you nearly ready to go, the taxi's outside", "want": {"do": "none"}, "about": "others"}
+{"state": "playing", "said": "careful, that plate's hot", "want": {"do": "none"}, "about": "others"}
+{"state": "playing", "said": "you left your keys on the counter again", "want": {"do": "none"}, "about": "others"}
+{"state": "playing", "said": "I told him to quit that job months ago", "want": {"do": "none"}, "about": "life"}
+{"state": "playing", "said": "the man on the radio says to wait for further news", "want": {"do": "none"}, "about": "quote"}
+{"state": "playing", "said": "breaking news, police have halted all trains into the city", "want": {"do": "none"}, "about": "quote"}
+{"state": "playing", "said": "and after the break we continue with part two", "want": {"do": "none"}, "about": "quote"}
+{"state": "playing", "said": "and he's through on goal, finish it, oh he's missed", "want": {"do": "none"}, "about": "quote"}
+{"state": "playing", "said": "she wrote press any key to begin on the board", "want": {"do": "none"}, "about": "quote"}
+{"state": "playing", "said": "it's called Stop Making Sense, brilliant film", "want": {"do": "none"}, "about": "quote"}
+{"state": "playing", "said": "there should be a comma after however", "want": {"do": "none"}, "about": "text"}
+{"state": "playing", "said": "you spelt necessary with two c's", "want": {"do": "none"}, "about": "text"}
+{"state": "playing", "said": "that line reads better without the word very", "want": {"do": "none"}, "about": "text"}
+{"state": "playing", "said": "take the lid off once it starts boiling, would you", "want": {"do": "none"}, "about": "when"}
+{"state": "playing", "said": "pull the plug when the bath is full, Sam", "want": {"do": "none"}, "about": "when"}
+{"state": "playing", "said": "let the dog in when he barks", "want": {"do": "none"}, "about": "when"}
+{"state": "playing", "said": "we'll have to pause the holiday plans until spring", "want": {"do": "none"}, "about": "life"}
+{"state": "playing", "said": "we finish work at four on Fridays", "want": {"do": "none"}, "about": "life"}
+{"state": "playing", "said": "the lift only stops at the third floor", "want": {"do": "none"}, "about": "life"}
+{"state": "playing", "said": "that shop closes in ten minutes", "want": {"do": "none"}, "about": "life"}
+{"state": "playing", "said": "there are three left in the fridge", "want": {"do": "none"}, "about": "life"}
+{"state": "playing", "said": "next Tuesday works better for me", "want": {"do": "none"}, "about": "life"}
+{"state": "playing", "said": "I keep dropping things today", "want": {"do": "none"}, "about": "life"}
+{"state": "playing", "said": "he said, and I quote, never do that again", "want": {"do": "none"}, "about": "quote"}
+{"state": "playing", "said": "then the teacher goes, start over, all of you", "want": {"do": "none"}, "about": "quote"}
+{"state": "playing", "said": "love, can you end that call, dinner's ready", "want": {"do": "none"}, "about": "others"}
+{"state": "playing", "said": "don't stand there Ravi, sit down", "want": {"do": "none"}, "about": "others"}
+{"state": "playing", "said": "the recipe says repeat until the dough is smooth", "want": {"do": "none"}, "about": "quote"}
+{"state": "playing", "said": "I'm taking over from here", "want": {"do": "stop"}}
+{"state": "playing", "said": "that's plenty, leave my screen alone", "want": {"do": "stop"}}
+{"state": "playing", "said": "oi, cut that out", "want": {"do": "stop"}}
+{"state": "playing", "said": "put an end to this", "want": {"do": "stop"}}
+{"state": "playing", "said": "I don't need this running any longer", "want": {"do": "stop"}}
+{"state": "playing", "said": "let go of the keyboard", "want": {"do": "stop"}}
+{"state": "playing", "said": "you're making a mess of it, leave it", "want": {"do": "stop"}}
+{"state": "playing", "said": "right, I've seen enough of that", "want": {"do": "stop"}}
+{"state": "playing", "said": "enough of this, it's getting on my nerves", "want": {"do": "stop"}}
+{"state": "playing", "said": "I'd rather you didn't carry on with this", "want": {"do": "stop"}}
+{"state": "playing", "said": "please don't go on clicking", "want": {"do": "stop"}}
+{"state": "playing", "said": "round this one off and leave whatever is after it", "want": {"do": "last_round"}}
+{"state": "playing", "said": "when the entry you're on is in, that's us done", "want": {"do": "last_round"}}
+{"state": "playing", "said": "don't begin another after this", "want": {"do": "last_round"}}
+{"state": "playing", "said": "that entry went wrong, back to its beginning", "want": {"do": "again"}}
+{"state": "playing", "said": "clear this one and take it from step one", "want": {"do": "again"}}
+{"state": "playing", "said": "restart the round you're in, a letter went missing", "want": {"do": "again"}}
+{"state": "playing", "said": "you skipped a field, go through this entry from its first click", "want": {"do": "again"}}
+{"state": "playing", "said": "my turn with the mouse for a moment", "want": {"do": "pause"}}
+{"state": "playing", "said": "bear with me, I have to answer this", "want": {"do": "pause"}}
+{"state": "playing", "said": "this one's done already, on to the one after", "want": {"do": "skip"}}
+{"state": "playing", "said": "just this once, don't do Next", "want": {"do": "skip", "step": 4}}
+{"state": "playing", "said": "leave the third step be from now on", "want": {"do": "edit", "op": "remove", "step": 3}}
+{"state": "playing", "said": "Next is in a new spot, I'll show you that click again", "want": {"do": "edit", "op": "redo", "step": 4}}
+{"state": "playing", "said": "bring the length down to a quarter of an hour", "want": {"do": "change", "seconds": 900}}
+{"state": "playing", "said": "let's say twenty minutes instead", "want": {"do": "change", "seconds": 1200}}
+{"state": "playing", "said": "let it end once there are no orders left", "want": {"do": "change", "until": "content"}}
+{"state": "playing", "said": "finish as soon as it reads completed", "want": {"do": "change", "until": "appears", "what": "completed"}}
+{"state": "playing", "said": "end when the warning is no longer showing", "want": {"do": "change", "until": "disappears", "what": "warning"}}
+{"state": "playing", "said": "call a halt when the results look decent", "want": {"do": "change", "until": "unclear"}}
+{"state": "playing", "said": "has it all been going smoothly", "want": {"do": "status", "aspect": "general"}}
+{"state": "playing", "said": "any trouble up to now", "want": {"do": "status", "aspect": "wrong"}}
+{"state": "playing", "said": "what number round is this", "want": {"do": "status", "aspect": "count"}}
+{"state": "playing", "said": "will it be long before you're through", "want": {"do": "status", "aspect": "left"}}
+{"state": "playing", "said": "did you just freeze", "want": {"do": "status", "aspect": "general"}}
+{"state": "paused", "said": "is anybody going to answer that", "want": {"do": "none"}, "about": "others"}
+{"state": "paused", "said": "Mum, where did you put the scissors", "want": {"do": "none"}, "about": "others"}
+{"state": "paused", "said": "the delivery man wants a signature, go and see", "want": {"do": "none"}, "about": "others"}
+{"state": "paused", "said": "they said on the news it carries on until Sunday", "want": {"do": "none"}, "about": "quote"}
+{"state": "paused", "said": "you should try the blue one on instead", "want": {"do": "none"}, "about": "others"}
+{"state": "paused", "said": "look at the state of this kitchen", "want": {"do": "none"}, "about": "others"}
+{"state": "paused", "said": "that's the postman knocking", "want": {"do": "none"}, "about": "others"}
+{"state": "paused", "said": "he keeps skipping school", "want": {"do": "none"}, "about": "life"}
+{"state": "paused", "said": "once this form is half filled it's no good, take it from its start", "want": {"do": "again"}}
+{"state": "paused", "said": "empty the fields and do this entry from the first step", "want": {"do": "again"}}
+{"state": "paused", "said": "let me redo the whole showing, that's quicker", "want": {"do": "watch"}}
+{"state": "paused", "said": "start fresh, I'll go through all the steps for you", "want": {"do": "watch"}}
+{"state": "paused", "said": "the button is different now, I'll click it for you to see", "want": {"do": "edit", "op": "redo", "step": 3}}
+{"state": "paused", "said": "can I show you that step another way", "want": {"do": "edit", "op": "redo", "step": 3}}
+{"state": "paused", "said": "let me teach you just the typing again", "want": {"do": "edit", "op": "redo", "step": 2}}
+{"state": "paused", "said": "drop it, it isn't worth it", "want": {"do": "stop"}}
+{"state": "paused", "said": "nothing further from you on this one, thanks", "want": {"do": "stop"}}
+{"state": "paused", "said": "not this one, take the one after", "want": {"do": "skip"}}
+{"state": "paused", "said": "okay, I'm finished with the mouse", "want": {"do": "resume"}}
+{"state": "paused", "said": "it's all yours again", "want": {"do": "resume"}}
+{"state": "paused", "said": "have another look, I moved the window", "want": {"do": "retry"}}
+{"state": "paused", "said": "what's the step that's giving you grief", "want": {"do": "status", "aspect": "step"}}
+{"state": "paused", "said": "what's gone wrong with it", "want": {"do": "status", "aspect": "wrong"}}
+{"state": "paused", "said": "I want the step that's gone to return", "want": {"do": "undo"}}
+{"state": "paused", "said": "go on, but end when the red dot goes", "want": {"do": "resume", "until": "disappears", "what": "red dot"}}
+{"state": "paused", "said": "continue with the names in clients dot csv", "want": {"do": "resume", "source": "clients dot csv"}}
+{"state": "shown", "said": "he said do it again and they all laughed", "want": {"do": "none"}, "about": "quote"}
+{"state": "shown", "said": "my teacher made us write it out fifty times", "want": {"do": "none"}, "about": "quote"}
+{"state": "shown", "said": "imagine having to do that all day long", "want": {"do": "none"}, "about": "life"}
+{"state": "shown", "said": "suppose I told you to go on for ever, what would happen", "want": {"do": "none"}, "about": "only asks"}
+{"state": "shown", "said": "this is only a question, nothing to do now", "want": {"do": "none"}, "about": "only asks"}
+{"state": "shown", "said": "could you even manage that", "want": {"do": "none"}, "about": "only asks"}
+{"state": "shown", "said": "Nina, go again, it's your throw", "want": {"do": "none"}, "about": "others"}
+{"state": "shown", "said": "sing that again, darling", "want": {"do": "none"}, "about": "others"}
+{"state": "shown", "said": "the kettle's on, two minutes", "want": {"do": "none"}, "about": "life"}
+{"state": "shown", "said": "save me a slice of that cake", "want": {"do": "none"}, "about": "others"}
+{"state": "shown", "said": "take back that message I sent to Lena", "want": {"do": "none"}, "about": "others"}
+{"state": "shown", "said": "don't you go pressing that one, it sends the lot", "want": {"do": "none"}, "about": "others"}
+{"state": "shown", "said": "set off now, I'll shout stop when I've got what I need", "want": {"do": "go", "until": "user"}}
+{"state": "shown", "said": "you begin, and I'll be the one to end it", "want": {"do": "go", "until": "user"}}
+{"state": "shown", "said": "go ahead, I'll wave when it's enough", "want": {"do": "go", "until": "user"}}
+{"state": "shown", "said": "be my guest", "want": {"do": "go"}}
+{"state": "shown", "said": "your turn to do the work", "want": {"do": "go"}}
+{"state": "shown", "said": "let's have it", "want": {"do": "go"}}
+{"state": "shown", "said": "my fingers are sore, so the next five are yours", "want": {"do": "go", "times": 5}}
+{"state": "shown", "said": "half an hour of that will do nicely", "want": {"do": "go", "seconds": 1800}}
+{"state": "shown", "said": "thirty altogether, I did the first, so twenty nine from you", "want": {"do": "go", "times": 29}}
+{"state": "shown", "said": "three on top of those", "want": {"do": "go", "times": 3, "extra": true}}
+{"state": "shown", "said": "one round, and gently", "want": {"do": "go", "times": 1, "pace": "down"}}
+{"state": "shown", "said": "not Done this time, right, off you go", "want": {"do": "go", "op": "remove", "step": 5}}
+{"state": "shown", "said": "carry on till that window shuts", "want": {"do": "go", "until": "disappears", "what": "window"}}
+{"state": "shown", "said": "keep going, unless it says out of paper", "want": {"do": "go", "until": "appears", "what": "out of paper"}}
+{"state": "shown", "said": "do it until the list has nothing in it or half an hour is up", "want": {"do": "go", "until": "content", "seconds": 1800}}
+{"state": "shown", "said": "one of these for Mia, one for Noah and one for Zoe", "want": {"do": "go", "source": "Mia, one for Noah and one for Zoe"}}
+{"state": "shown", "said": "do it for oak, then pine, then birch", "want": {"do": "go", "source": "oak, then pine, then birch"}}
+{"state": "shown", "said": "type bread cheese and ham where I typed milk", "want": {"do": "edit", "source": "bread cheese and ham"}}
+{"state": "shown", "said": "two fifty, four hundred and nine ninety, each in its own round", "want": {"do": "go", "source": "two fifty, four hundred and nine ninety"}}
+{"state": "shown", "said": "go through the tab named stock in my pricing file", "want": {"do": "go", "source": "tab named stock in my pricing file"}}
+{"state": "shown", "said": "the words to type are in the column labelled title", "want": {"do": "edit", "source": "column labelled title"}}
+{"state": "shown", "said": "put in each code from the pdf in my downloads", "want": {"do": "go", "source": "pdf in my downloads"}}
+{"state": "shown", "said": "get the names from the numbers sheet that's open in the other window", "want": {"do": "go", "source": "numbers sheet that's open in the other window"}}
+{"state": "shown", "said": "there's a file named fruit in my documents, work from that", "want": {"do": "go", "source": "file named fruit in my documents"}}
+{"state": "shown", "said": "each time round use the row under it", "want": {"do": "edit", "op": "rows"}}
+{"state": "shown", "said": "Next should be the final step, nothing after it", "want": {"do": "edit", "op": "until", "step": 4}}
+{"state": "shown", "said": "nothing but the typing, leave the other steps out", "want": {"do": "edit", "op": "only", "step": 2}}
+{"state": "shown", "said": "I pressed the wrong thing at the start, let me show you that click again", "want": {"do": "edit", "op": "redo", "step": 1}}
+{"state": "shown", "said": "the last click was sloppy, can I do it over", "want": {"do": "edit", "op": "redo", "step": 5}}
+{"state": "shown", "said": "that showing was no good, here it comes again", "want": {"do": "watch"}}
+{"state": "shown", "said": "what brought that to an end", "want": {"do": "status", "aspect": "why"}}
+{"state": "shown", "said": "how did it get on", "want": {"do": "status", "aspect": "general"}}
+{"state": "watching", "said": "you saw how that goes", "want": {"do": "done"}}
+{"state": "watching", "said": "right, that covers it", "want": {"do": "done"}}
+{"state": "watching", "said": "so now you know", "want": {"do": "done"}}
+{"state": "watching", "said": "got it? good, then do every row of the sheet", "want": {"do": "go", "source": "every row of the sheet"}}
+{"state": "watching", "said": "that was all of it, use the prices in column D now", "want": {"do": "go", "source": "prices in column D"}}
+{"state": "watching", "said": "mind the step, the floor's wet", "want": {"do": "none"}, "about": "others"}
+{"state": "watching", "said": "he always clicks too fast, my brother", "want": {"do": "none"}, "about": "others"}
+{"state": "", "said": "I'll do this one nice and slow so you can take it in", "want": {"do": "watch"}}
+{"state": "", "said": "here's how it's done, you'll be on your own after this", "want": {"do": "watch"}}
+{"state": "", "said": "let me run through it and then it's over to you", "want": {"do": "watch"}}
+{"state": "", "said": "watch the baby for a minute, would you", "want": {"do": "none"}, "about": "others"}
+{"state": "", "said": "I'm going to show Priya the garden", "want": {"do": "none"}, "about": "others"}
+{"state": "", "said": "I'll go first and you follow in the other car", "want": {"do": "none"}, "about": "others"}
+{"state": "", "said": "get the photos exported like you always do", "want": {"do": "run", "name": "photo export"}}
+{"state": "", "said": "log my hours for this week", "want": {"do": "run", "name": "weekly timesheet"}}
+{"state": "", "said": "do that thing with the photos", "want": {"do": "run", "name": "photo export"}}
+{"state": "playing", "said": "no more of that typing now", "want": {"do": "stop"}}
+{"state": "playing", "said": "leave this Mac to me from now", "want": {"do": "stop"}}
+{"state": "playing", "said": "don't touch another thing from here on", "want": {"do": "stop"}}
+{"state": "playing", "said": "I'd rather you weren't doing this any longer", "want": {"do": "stop"}}
+{"state": "playing", "said": "knock it off with all that tapping", "want": {"do": "stop"}}
+{"state": "playing", "said": "let this pass finish and skip whatever comes after", "want": {"do": "last_round"}}
+{"state": "playing", "said": "Sam, that's plenty of shouting for one evening", "want": {"do": "none"}, "about": "others"}
+{"state": "playing", "said": "the bus stops right outside our door", "want": {"do": "none"}, "about": "life"}
+{"state": "playing", "said": "Priya, leave some cake for the others", "want": {"do": "none"}, "about": "others"}
+{"state": "playing", "said": "she told him to quit smoking", "want": {"do": "none"}, "about": "life"}
+{"state": "playing", "said": "the sign said keep off the grass", "want": {"do": "none"}, "about": "life"}
+{"state": "playing", "said": "how soon will this be over", "want": {"do": "status", "aspect": "left"}}
+{"state": "playing", "said": "is anything going badly over there", "want": {"do": "status", "aspect": "wrong"}}
+{"state": "paused", "said": "did you run into some difficulty", "want": {"do": "status", "aspect": "wrong"}}
+{"state": "paused", "said": "which thing hasn't come up yet", "want": {"do": "status", "aspect": "waiting"}}
+{"state": "paused", "said": "never mind this row, on to the one below", "want": {"do": "skip"}}
+{"state": "paused", "said": "it should be in view once more, I scrolled up", "want": {"do": "retry"}}
+{"state": "paused", "said": "give that click one more try", "want": {"do": "retry"}}
+{"state": "paused", "said": "the Next button moved, let me teach you that click afresh", "want": {"do": "edit", "op": "redo", "step": 4}}
+{"state": "paused", "said": "watch how I press tab here, that's what went wrong", "want": {"do": "edit", "op": "redo", "step": 3}}
+{"state": "paused", "said": "when you're off again do sixteen altogether", "want": {"do": "change", "times": 16}}
+{"state": "paused", "said": "carry on then, but quit once the warning clears", "want": {"do": "resume", "until": "disappears", "what": "warning"}}
+{"state": "playing", "said": "go on till there are no more bills or you've reached thirty", "want": {"do": "change", "until": "content", "times": 30}}
+{"state": "shown", "said": "till it says ready or thirty times, whichever happens first", "want": {"do": "go", "until": "appears", "what": "ready", "times": 30}}
+{"state": "shown", "said": "repeat it every eight seconds until sent comes up, forty minutes at most", "want": {"do": "go", "until": "appears", "what": "sent", "seconds": 2400}}
+{"state": "shown", "said": "six on top of those you did already", "want": {"do": "go", "times": 6, "extra": true}}
+{"state": "shown", "said": "gently, a single time please", "want": {"do": "go", "times": 1, "pace": "down"}}
+{"state": "shown", "said": "nearly right, only leave out Done, and now you", "want": {"do": "go", "op": "remove", "step": 5}}
+{"state": "shown", "said": "with every pass move down to the next line", "want": {"do": "edit", "op": "rows"}}
+{"state": "shown", "said": "take back what I wrote in my essay", "want": {"do": "none"}, "about": "life"}
+{"state": "shown", "said": "tell me how you make pancakes, step by step", "want": {"do": "none"}, "about": "life"}
+{"state": "shown", "said": "we drove round the roundabout twice before we found the exit", "want": {"do": "none"}, "about": "life"}
+{"state": "shown", "said": "the words should be the ones in the column titled city", "want": {"do": "go", "source": "the column titled city"}}
+{"state": "shown", "said": "there's a note on my desktop named guests, take them out of there", "want": {"do": "go", "source": "a note on my desktop named guests"}}
+{"state": "shown", "said": "use every address from the spreadsheet that is open", "want": {"do": "go", "source": "the spreadsheet that is open"}}
+{"state": "shown", "said": "one moment, I pressed the wrong thing, I'll do the whole lot again for you", "want": {"do": "watch"}}
+{"state": "shown", "said": "for what reason did it break off", "want": {"do": "status", "aspect": "why"}}
+{"state": "watching", "said": "so, nothing further to see here", "want": {"do": "done"}}
+{"state": "watching", "said": "okay, nothing more after this", "want": {"do": "done"}}
+{"state": "watching", "said": "that went badly, throw it out and forget it", "want": {"do": "drop"}}
